@@ -189,11 +189,11 @@ def palco(c, t):
         show(c, t, 73.8, 90, 1180, L("junho: R$ 180", 60, GREEN, MARKER), anim="left", d=0.3)
         hero(c, t, 880, FY, 0.9, [(0, "present_l"), (73.8, "thumb")], [(0, "confident"), (73.8, "happy")], look=-0.8)
     else:  # fim
-        show(c, t, 76.1, 370, 830, MM("QUANTO FICOU", 72, NAVY), anim="stamp")
-        show(c, t, 76.8, 370, 935, MM("A SUA PARCELA?", 72, RED), anim="stamp")
+        show(c, t, 76.1, 380, 830, MM("QUANTO FICOU", 64, NAVY), anim="stamp")
+        show(c, t, 76.8, 380, 930, MM("A SUA PARCELA?", 60, RED), anim="stamp")
         show(c, t, 78.0, 190, 1110, sc(phone, s=1.0), anim="pop")
         show(c, t, 78.2, 470, 1110, HL("COMENTA AÍ", 76, LYELLOW), anim="stamp")
-        hero(c, t, 880, FY, 0.9, [(0, "point_l")], [(0, "happy"), (78.2, "grin")], look=-0.8)
+        hero(c, t, 880, FY, 0.9, [(0, "finger_up"), (78.2, "point_l")], [(0, "happy"), (78.2, "grin")], look=-0.8)
 
 
 def cena(c, t):
