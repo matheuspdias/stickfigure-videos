@@ -1,13 +1,11 @@
-fila_tiktok: falta o campo audio_blocos
 [publicar] baixando bloco 1/1
-[publicar] bloco 1: 87.48s (esperado 87.45s)
-/home/runner/work/stickfigure-videos/stickfigure-videos/out/pix-parcelado-quanto-custa/bloco1.mp3: 87.484s, início 0.000s, diferença -101 dB -> ok
-/home/runner/work/stickfigure-videos/stickfigure-videos/out/pix-parcelado-quanto-custa_narracao.wav 87.484s
+[publicar] bloco 1: 79.10s (esperado 79.05s)
+/home/runner/work/stickfigure-videos/stickfigure-videos/out/checklist-fatura-black-friday/bloco1.mp3: 79.099s, início 0.000s, diferença -101 dB -> ok
+/home/runner/work/stickfigure-videos/stickfigure-videos/out/checklist-fatura-black-friday_narracao.wav 79.099s
 [publicar] renderizando o vertical
 efeitos sonoros: 0 eventos, volume 0.81
-/home/runner/work/stickfigure-videos/stickfigure-videos/out/pix-parcelado-quanto-custa_base.mp4 6 MB
-/home/runner/work/stickfigure-videos/stickfigure-videos/out/pix-parcelado-quanto-custa_tiktok.mp4 7.4 MB 87.5 s
-[publicar] pronto: 87.5s, 7.4 MB
-release not found
-https://github.com/matheuspdias/stickfigure-videos/releases/tag/tiktok-pix-parcelado-quanto-custa
-[publicar] release: https://github.com/matheuspdias/stickfigure-videos/releases/tag/tiktok-pix-parcelado-quanto-custa
+/home/runner/work/stickfigure-videos/stickfigure-videos/out/checklist-fatura-black-friday_base.mp4 5 MB
+/home/runner/work/stickfigure-videos/stickfigure-videos/out/checklist-fatura-black-friday_tiktok.mp4 7.0 MB 79.1 s
+[publicar] pronto: 79.1s, 7.0 MB
+https://github.com/matheuspdias/stickfigure-videos/releases/tag/tiktok-checklist-fatura-black-friday
+[publicar] release: https://github.com/matheuspdias/stickfigure-videos/releases/tag/tiktok-checklist-fatura-black-friday
