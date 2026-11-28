@@ -98,6 +98,7 @@ Tom de quem avisa um amigo: informa os custos e as regras escondidas sem dizer s
 - Janeiro de 2027: você já deve uns R$ 4 mil (IPVA carro R$ 40 mil SP 4% = R$ 1.600, -3% em jan ou 5x de R$ 320; IPTU ~R$ 1.000; material ~R$ 500/filho, mesmo item até 3x; fatura Natal/Black Friday ~R$ 1.000; total R$ 4.100 > salário de R$ 3 mil; 2ª parcela do 13º ~R$ 1.250 não paga 1/3) (`janeiro-2027-contas`, extra pedido em 25/11; cobre o item de Checklist "4 passos de janeiro" e o "POV: chegou o IPVA e o IPTU": não repetir o ângulo)
 - Salário mínimo 2027 (previsão R$ 1.741, +R$ 120, 7,4%; depende do INPC): INSS 7,5% R$ 121 -> R$ 130, líquido +R$ 111/mês, R$ 1.443 no ano com 13º; aparece no salário de fevereiro; DAS do MEI R$ 81,05 -> R$ 87,05 (+R$ 72/ano); pisos: aposentadoria/pensão, BPC, seguro-desemprego, abono PIS; acima do mínimo depende da categoria (`salario-minimo-2027-o-que-muda`, 26/11 18h, item 18h da Fila do Matheus)
 - Bets proibidas, mas o golpe não: MP 1.394/2026 (em vigor 06/10/2026); 60 mil+ endereços suspeitos (IBJR/LegitBet, até 27/10); site clandestino pode não pagar, sem a quem reclamar; Pix para empresas de fachada (PCDF, ~R$ 740 mi); virada R$ 50/semana = ~R$ 217/mês = R$ 2.600/ano; CDB 100% CDI 13,65% ~R$ 2.750 líquido em 1 ano, ~R$ 17.500 em 5 anos; metade = R$ 1.300/ano (`bets-golpe-50-por-semana`, 27/11 18h, item 18h da Fila do Matheus)
+- Pix parcelado: quanto custa de verdade R$ 1.000 em 12x (empréstimo; BC desistiu de regular em dez/2025; Inter/C6 a partir de 3,99% a.m., média ~5%, CET ~8%): 4% R$ 107 = R$ 1.280, 5% R$ 113 = R$ 1.350, 8% R$ 133 = ~R$ 1.600; virada: 10% de desconto no Pix (R$ 900) parcelado a 5% = R$ 1.218 x 12x sem juros no cartão R$ 1.000; melhor que rotativo/cheque especial, olha o CET (`pix-parcelado-quanto-custa`, 29/11 18h; ideia "Pix parcelado" da lista de ideias)
 - Série: planta, carro, consignado, consórcio, cartão de crédito, MEI (acima)
 
 ## Ideias soltas (a automação pode usar)
@@ -114,7 +115,7 @@ Prioridade: temas que DIVIDEM OPINIÃO (pedido do Matheus em 09/11/2026). Exempl
 - Dar mesada para filho ou não?
 - Aluguel x Minha Casa Minha Vida, Ana x Bruno (apê de R$ 298 mil, parcela ~R$ 1.900; no MCMV comprar ganha: ~R$ 240 mil x ~R$ 100 mil em 10 anos). Roteiro, palavras, cenas e capa prontos em `videos/aluguel-ou-mcmv/` (falta post.txt e fila; o áudio HeyGen está no roteiro.txt)
 - Delivery 3x por semana: a conta do ano (roteiro pronto em git, commit 0afc7b4)
-- Pix parcelado / "compre agora, pague depois": quanto custa de verdade
+- Pix parcelado / "compre agora, pague depois": quanto custa de verdade (FEITO: `pix-parcelado-quanto-custa`)
 - Rotativo do cartão: R$ 1.000 esquecidos por um ano (atenção: o ep. 5 da série já fez R$ 1.000 no rotativo + parcelamento; só use com outro ângulo)
 - Quanto custa de verdade ter um carro por mês (além da parcela)
 - Aumento de salário que não aparece: a faixa do IR e do INSS
