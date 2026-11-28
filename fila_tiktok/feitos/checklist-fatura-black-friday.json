@@ -3,10 +3,8 @@
   "data": "2026-11-29",
   "horario": "10:00",
   "titulo": "Fatura da Black Friday: 3 passos antes de pagar",
-  "audio_blocos": [
-    "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/checklist-fatura-black-friday/bloco1.mp3"
-  ],
   "duracoes": [
     79.052
-  ]
+  ],
+  "release": "https://github.com/matheuspdias/stickfigure-videos/releases/tag/tiktok-checklist-fatura-black-friday"
 }
