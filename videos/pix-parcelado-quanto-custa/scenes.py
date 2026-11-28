@@ -66,7 +66,7 @@ def quadro(c, t):
     else:
         text(c, "juros:", 100, 485, 50, HAND, DGRAY, align="l")
     cur = [x for x in TAXAS if x[0] <= t][-1]
-    c.save(); k = ease_out_back(clamp01((t - cur[0]) / 0.35)) if cur[0] > 0 else 1.0
+    c.save(); k = max(0.05, ease_out_back(clamp01((t - cur[0]) / 0.35))) if cur[0] > 0 else 1.0
     c.translate(330, 470); c.scale(k, k)
     text(c, cur[1], 0, 22, 76, MARKER, cur[2], align="l")
     c.restore()
