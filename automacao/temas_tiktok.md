@@ -132,3 +132,4 @@ Prioridade: temas que DIVIDEM OPINIÃO (pedido do Matheus em 09/11/2026). Exempl
 - Promessa de ganho, enriquecimento rápido, apostas, cripto especulativa
 - Política partidária e eleições
 - consorcio-ou-financiamento (28/11/2026): consórcio x financiamento, carro de R$ 80 mil
+- morar-com-os-pais-ate-30 (29/11/2026): morar com os pais até os 30 x sair aos 22
