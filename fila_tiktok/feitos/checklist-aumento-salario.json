@@ -3,10 +3,8 @@
   "data": "2026-11-30",
   "horario": "10:00",
   "titulo": "Ganhou aumento? 3 passos antes de gastar",
-  "audio_blocos": [
-    "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/checklist-aumento-salario/bloco1.mp3"
-  ],
   "duracoes": [
     69.061
-  ]
+  ],
+  "release": "https://github.com/matheuspdias/stickfigure-videos/releases/tag/tiktok-checklist-aumento-salario"
 }

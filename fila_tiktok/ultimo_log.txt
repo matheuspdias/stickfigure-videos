@@ -1,11 +1,12 @@
 [publicar] baixando bloco 1/1
-[publicar] bloco 1: 79.10s (esperado 79.05s)
-/home/runner/work/stickfigure-videos/stickfigure-videos/out/checklist-fatura-black-friday/bloco1.mp3: 79.099s, início 0.000s, diferença -101 dB -> ok
-/home/runner/work/stickfigure-videos/stickfigure-videos/out/checklist-fatura-black-friday_narracao.wav 79.099s
+[publicar] bloco 1: 69.09s (esperado 69.06s)
+/home/runner/work/stickfigure-videos/stickfigure-videos/out/checklist-aumento-salario/bloco1.mp3: 69.094s, início 0.000s, diferença -101 dB -> ok
+/home/runner/work/stickfigure-videos/stickfigure-videos/out/checklist-aumento-salario_narracao.wav 69.094s
 [publicar] renderizando o vertical
 efeitos sonoros: 0 eventos, volume 0.81
-/home/runner/work/stickfigure-videos/stickfigure-videos/out/checklist-fatura-black-friday_base.mp4 5 MB
-/home/runner/work/stickfigure-videos/stickfigure-videos/out/checklist-fatura-black-friday_tiktok.mp4 7.0 MB 79.1 s
-[publicar] pronto: 79.1s, 7.0 MB
-https://github.com/matheuspdias/stickfigure-videos/releases/tag/tiktok-checklist-fatura-black-friday
-[publicar] release: https://github.com/matheuspdias/stickfigure-videos/releases/tag/tiktok-checklist-fatura-black-friday
+/home/runner/work/stickfigure-videos/stickfigure-videos/out/checklist-aumento-salario_base.mp4 4 MB
+/home/runner/work/stickfigure-videos/stickfigure-videos/out/checklist-aumento-salario_tiktok.mp4 6.1 MB 69.1 s
+[publicar] pronto: 69.1s, 6.1 MB
+release not found
+https://github.com/matheuspdias/stickfigure-videos/releases/tag/tiktok-checklist-aumento-salario
+[publicar] release: https://github.com/matheuspdias/stickfigure-videos/releases/tag/tiktok-checklist-aumento-salario
