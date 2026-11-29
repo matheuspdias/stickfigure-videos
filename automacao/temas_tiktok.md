@@ -139,7 +139,7 @@ Prioridade: temas que DIVIDEM OPINIÃO (pedido do Matheus em 09/11/2026). Exempl
 
 ## Lacunas do Search Insights (prints de 29/11/2026), ainda não feitas
 - "como calcular o valor da conta" (Educação, 4,2 mi): conta de luz com ar-condicionado
-- primeiro emprego (391 mi, Popular em BR): quanto cai do primeiro salário mínimo (INSS + 6% de VT)
+- primeiro emprego (391 mil, Popular em BR): quanto cai do primeiro salário mínimo (INSS + 6% de VT)
 - "informações sobre revendas de automóveis" (1,56 mi): quanto perde vendendo o carro pra loja x particular
 - "restrições de compra no Brasil" (26,7 mi): nome sujo, quanto a dívida vira
 - "cómo pagar deudas más rápido" (599 mil): bola de neve x avalanche
