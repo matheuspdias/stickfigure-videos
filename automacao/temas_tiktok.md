@@ -135,3 +135,13 @@ Prioridade: temas que DIVIDEM OPINIÃO (pedido do Matheus em 09/11/2026). Exempl
 - consorcio-ou-financiamento (28/11/2026): consórcio x financiamento, carro de R$ 80 mil
 - morar-com-os-pais-ate-30 (29/11/2026): morar com os pais até os 30 x sair aos 22
 - horas-pra-pagar-iphone (29/11/2026): horas de trabalho pra pagar um iPhone 18 Pro, Brasil x EUA
+- compra-errada-black-friday (29/11/2026): direito de arrependimento x loja física. Termo da lacuna do Search Insights: "como lidar com compra errada" (113 mi)
+
+## Lacunas do Search Insights (prints de 29/11/2026), ainda não feitas
+- "como calcular o valor da conta" (Educação, 4,2 mi): conta de luz com ar-condicionado
+- primeiro emprego (391 mi, Popular em BR): quanto cai do primeiro salário mínimo (INSS + 6% de VT)
+- "informações sobre revendas de automóveis" (1,56 mi): quanto perde vendendo o carro pra loja x particular
+- "restrições de compra no Brasil" (26,7 mi): nome sujo, quanto a dívida vira
+- "cómo pagar deudas más rápido" (599 mil): bola de neve x avalanche
+- "Uber entregas" (31,7 mil, +1.000%): quanto sobra fazendo entrega de moto
+Regra: o termo exato da busca entra na 1ª frase da narração, no título da tela, na capa e na 1ª linha da legenda.
