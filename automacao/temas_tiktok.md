@@ -7,6 +7,7 @@ O Matheus pode mexer à vontade: pôr ideias em "Fila do Matheus" (têm priorida
 - 4 passos de janeiro: IPVA, IPTU, material escolar e fatura, na ordem certa
 
 ## Checklist já feitos
+- Ganhou aumento? 3 passos: R$ 3.000 -> R$ 3.500 inteiro na faixa de 12% do INSS 2026 (+R$ 60), líquido +R$ 440; IR zero até R$ 5 mil; FGTS +R$ 40/mês; metade (R$ 220) no Pix do dia do salário = R$ 2.640 no ano; não troca por parcela (celular R$ 2.600 em 12x ~R$ 220) (`checklist-aumento-salario`, 30/11 10h; lista de Checklist vazia, tema escolhido pela automação a partir da ideia "Aumento de salário que não aparece")
 - Fatura da Black Friday: 3 passos antes de pagar: fone R$ 300 em 3x + air fryer R$ 600 em 6x + celular R$ 2.000 em 10x = R$ 400/mês até setembro (março R$ 280, junho R$ 180); confere linha por linha (duplicada, frete, garantia estendida R$ 200 = R$ 20/mês; 7 dias de arrependimento online, CDC art. 49; contesta no app); paga inteira, rotativo ~15%/mês (R$ 1.000 -> R$ 1.150), parcela a fatura -> R$ 380/mês (`checklist-fatura-black-friday`, 29/11 10h; o item "4 passos de janeiro" da lista foi pulado porque o `janeiro-2027-contas` já cobriu o ângulo)
 - MEI: 3 passos antes do dia 20: DAS serviços R$ 86 (2026); multa 0,33%/dia até 20% + juros, 12 meses esquecidos > R$ 1.200; app do MEI, parcelamento até 60x (mín. R$ 50), dívida ativa, 12 meses sem pagar pode perder o INSS; separa R$ 86 na 1ª venda = < R$ 3/dia; DASN até 31/05 (`checklist-das-mei-dia-20`, 28/11 10h)
 - Vale-alimentação: 3 passos no dia que cai: VA R$ 600 = R$ 20/dia; básico do mês (arroz, feijão, óleo, café, macarrão, leite) ~R$ 250 no dia 1; separa o carrinho (limpeza e higiene não entram no VA, paga com o salário); R$ 350 ÷ 4 = ~R$ 87/semana, olha o saldo toda segunda (`checklist-vale-alimentacao`, 27/11 10h)
@@ -99,6 +100,7 @@ Tom de quem avisa um amigo: informa os custos e as regras escondidas sem dizer s
 - Salário mínimo 2027 (previsão R$ 1.741, +R$ 120, 7,4%; depende do INPC): INSS 7,5% R$ 121 -> R$ 130, líquido +R$ 111/mês, R$ 1.443 no ano com 13º; aparece no salário de fevereiro; DAS do MEI R$ 81,05 -> R$ 87,05 (+R$ 72/ano); pisos: aposentadoria/pensão, BPC, seguro-desemprego, abono PIS; acima do mínimo depende da categoria (`salario-minimo-2027-o-que-muda`, 26/11 18h, item 18h da Fila do Matheus)
 - Bets proibidas, mas o golpe não: MP 1.394/2026 (em vigor 06/10/2026); 60 mil+ endereços suspeitos (IBJR/LegitBet, até 27/10); site clandestino pode não pagar, sem a quem reclamar; Pix para empresas de fachada (PCDF, ~R$ 740 mi); virada R$ 50/semana = ~R$ 217/mês = R$ 2.600/ano; CDB 100% CDI 13,65% ~R$ 2.750 líquido em 1 ano, ~R$ 17.500 em 5 anos; metade = R$ 1.300/ano (`bets-golpe-50-por-semana`, 27/11 18h, item 18h da Fila do Matheus)
 - Pix parcelado: quanto custa de verdade R$ 1.000 em 12x (empréstimo; BC desistiu de regular em dez/2025; Inter/C6 a partir de 3,99% a.m., média ~5%, CET ~8%): 4% R$ 107 = R$ 1.280, 5% R$ 113 = R$ 1.350, 8% R$ 133 = ~R$ 1.600; virada: 10% de desconto no Pix (R$ 900) parcelado a 5% = R$ 1.218 x 12x sem juros no cartão R$ 1.000; melhor que rotativo/cheque especial, olha o CET (`pix-parcelado-quanto-custa`, 29/11 18h; ideia "Pix parcelado" da lista de ideias)
+- Delivery 3x por semana: a conta do ano: pedido R$ 50 -> R$ 150/semana, ~R$ 650/mês, R$ 7.800/ano; taxa entrega+serviço ~R$ 10 (estimativa) x 156 pedidos = R$ 1.560 (quase 1 mínimo); virada: retira no balcão + troca 1 pedido por prato de ~R$ 15 = R$ 35 x 52 = R$ 1.820/ano (`delivery-conta-do-ano`, 30/11 18h; ideia "Delivery 3x por semana" da lista de ideias)
 - Série: planta, carro, consignado, consórcio, cartão de crédito, MEI (acima)
 
 ## Ideias soltas (a automação pode usar)
@@ -114,14 +116,13 @@ Prioridade: temas que DIVIDEM OPINIÃO (pedido do Matheus em 09/11/2026). Exempl
 - Faculdade particular ainda compensa? (mensalidade x salário)
 - Dar mesada para filho ou não?
 - Aluguel x Minha Casa Minha Vida, Ana x Bruno (apê de R$ 298 mil, parcela ~R$ 1.900; no MCMV comprar ganha: ~R$ 240 mil x ~R$ 100 mil em 10 anos). Roteiro, palavras, cenas e capa prontos em `videos/aluguel-ou-mcmv/` (falta post.txt e fila; o áudio HeyGen está no roteiro.txt)
-- Delivery 3x por semana: a conta do ano (roteiro pronto em git, commit 0afc7b4)
+- Delivery 3x por semana: a conta do ano (FEITO: `delivery-conta-do-ano`)
 - Pix parcelado / "compre agora, pague depois": quanto custa de verdade (FEITO: `pix-parcelado-quanto-custa`)
 - Rotativo do cartão: R$ 1.000 esquecidos por um ano (atenção: o ep. 5 da série já fez R$ 1.000 no rotativo + parcelamento; só use com outro ângulo)
 - Quanto custa de verdade ter um carro por mês (além da parcela)
-- Aumento de salário que não aparece: a faixa do IR e do INSS
+- Aumento de salário que não aparece: a faixa do IR e do INSS (o Checklist `checklist-aumento-salario` já usou R$ 3.000 -> R$ 3.500; só com outro ângulo, ex.: quem passa de R$ 5 mil e começa a pagar IR)
 - POV: chegou o IPVA e o IPTU em janeiro
-- POV: você ganhou um aumento de R$ 500
-- Delivery 3x por semana: a conta do ano
+- POV: você ganhou um aumento de R$ 500 (perto do `checklist-aumento-salario`; evitar)
 - Quanto rende R$ 1.000 em cada lugar (poupança, CDB, Tesouro) por 1 ano
 - Quanto juntar por mês para trocar de celular sem parcelar
 - Datas do mês: 13º (2ª parcela até 20/12), Black Friday, IPVA/IPTU em janeiro, volta às aulas, Imposto de Renda (mar-mai), férias

@@ -1,0 +1,12 @@
+{
+  "slug": "delivery-conta-do-ano",
+  "data": "2026-11-30",
+  "horario": "18:00",
+  "titulo": "Delivery 3x por semana: a conta do ano",
+  "audio_blocos": [
+    "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/delivery-conta-do-ano/bloco1.mp3"
+  ],
+  "duracoes": [
+    66.704
+  ]
+}
