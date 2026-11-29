@@ -1,0 +1,13 @@
+Como calcular o valor da conta de luz? O Lucas comprou um ar-condicionado pra dormir no calor. Quanto você acha que a conta dele subiu? Faz a conta comigo.
+
+A conta é simples. Potência do aparelho, em quilowatts, vezes as horas ligado, vezes trinta dias. Isso dá o consumo em quilowatt-hora. Depois, multiplica pela tarifa. Na média do Brasil, com imposto, fica perto de um real por quilowatt-hora.
+
+O ar do Lucas é de doze mil BTUs, modelo comum. Ele puxa uns um vírgula dois quilowatts. Oito horas por noite, trinta noites. Dá duzentos e oitenta e oito quilowatts-hora. Duzentos e oitenta e oito reais a mais na conta. Todo mês.
+
+O Bruno comprou o mesmo tamanho, mas inverter. Depois que o quarto esfria, ele gasta bem menos: uns zero vírgula sete quilowatts, em média. Cento e sessenta e oito reais por mês. Cento e vinte a menos que o Lucas. Em um ano, mil, quatrocentos e quarenta reais.
+
+Pra comparar: o chuveiro elétrico de uma família de quatro pessoas dá uns cento e dez reais. A geladeira, uns quarenta.
+
+Quer saber a sua tarifa? Está na sua conta, no valor do quilowatt-hora. E ainda tem a bandeira, que muda todo mês.
+
+Quanto veio a sua conta de luz esse mês? Comenta aí.
