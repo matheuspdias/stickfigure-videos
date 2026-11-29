@@ -137,10 +137,12 @@ Prioridade: temas que DIVIDEM OPINIÃO (pedido do Matheus em 09/11/2026). Exempl
 - horas-pra-pagar-iphone (29/11/2026): horas de trabalho pra pagar um iPhone 18 Pro, Brasil x EUA
 - compra-errada-black-friday (29/11/2026): direito de arrependimento x loja física. Termo da lacuna do Search Insights: "como lidar com compra errada" (113 mi)
 
+- vender-carro-loja-ou-particular (29/11/2026): loja x particular, golpe do falso intermediário. Lacuna: "informações sobre revendas de automóveis" (1,56 mi)
+- conta-de-luz-ar-condicionado: roteiro pronto e narração pedida em 29/11 (falta cenas)
+
 ## Lacunas do Search Insights (prints de 29/11/2026), ainda não feitas
 - "como calcular o valor da conta" (Educação, 4,2 mi): conta de luz com ar-condicionado
 - primeiro emprego (391 mil, Popular em BR): quanto cai do primeiro salário mínimo (INSS + 6% de VT)
-- "informações sobre revendas de automóveis" (1,56 mi): quanto perde vendendo o carro pra loja x particular
 - "restrições de compra no Brasil" (26,7 mi): nome sujo, quanto a dívida vira
 - "cómo pagar deudas más rápido" (599 mil): bola de neve x avalanche
 - "Uber entregas" (31,7 mil, +1.000%): quanto sobra fazendo entrega de moto
