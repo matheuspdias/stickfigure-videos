@@ -12,7 +12,8 @@ PINKISH = (1, 0.8, 0.76)
 PINKD = (0.85, 0.30, 0.52)
 PINKL = (1, 0.85, 0.92)
 
-SFX = [(10.54, "tum"), (17.66, "tum"), (44.39, "soft_ding"), (50.23, "tum")]
+CUT, D = 20.85, 5.12   # frase nova ("se o vendedor perceber que você tem pressa...") encaixada em 20,85 s
+SFX = [(10.54, "tum"), (17.66, "tum"), (44.39 + D, "soft_ding"), (50.23 + D, "tum")]
 SFX_SKIP = ("anim:pop", "anim:drop", "anim:stamp", "anim:fade", "anim:up", "anim:left", "anim:right", "arrow", "appear", "key", "transition")
 
 
@@ -91,7 +92,9 @@ def s01(c, t):  # 0 - 13.5  gancho: a FIPE subindo no quadro 0
         nome(c, 150, "ANA", PINKD); nome(c, 880, "BRUNO", GREEN)
 
 
-def s02(c, t):  # 13.5 - 28.7  Ana vende para a revenda
+def s02(c, t):  # 13.5 - 28.7+D  Ana vende para a revenda (com a frase nova da proposta agressiva)
+    def k(x):
+        return x if x < CUT else x + D
     floor(c)
     show(c, t, 13.6, CX, 250, lambda c: ribbon(c, "ANA: REVENDA", PINKD, 60), anim="stamp")
     show(c, t, 13.9, 220, 530, sc(loja, s=0.8), anim="pop")
@@ -99,12 +102,14 @@ def s02(c, t):  # 13.5 - 28.7  Ana vende para a revenda
     show(c, t, 17.0, 400, 510, L("ofereceu:", 46, DGRAY), anim="up")
     show(c, t, 17.66, 400, 600, L("R$ 48 mil", 80, RED, MARKER), anim="left", d=0.3)
     show(c, t, 19.2, 640, 690, lambda c: hl(c, "~80% da Fipe", 0, 0, 48, PINKISH, RED), anim="stamp")
-    show(c, t, 21.3, 120, 820, L("a loja precisa:", 46, INK, MARKER), anim="up")
+    show(c, t, 22.6, 120, 790, L("viu que tem pressa?", 46, DGRAY), anim="up")
+    show(c, t, 24.6, 520, 790, L("até R$ 40 mil", 60, RED, MARKER), anim="left", d=0.3)
+    show(c, t, k(21.3), 120, 890, L("a loja precisa:", 46, INK, MARKER), anim="up")
     for i, (t0, s) in enumerate(((22.6, "revisar o carro"), (24.0, "deixar no pátio"), (25.7, "ter lucro"))):
-        show(c, t, t0, 140, 890 + i * 60, L("• " + s, 44, DGRAY), anim="up")
-    show(c, t, 26.6, 560, 960, sc(check_icon, 36), anim="pop")
-    show(c, t, 26.8, 610, 960, L("dinheiro na hora", 44, GREEN, MARKER), anim="left", d=0.3)
-    ana(c, t, 870, 0.45, [(0, "stand"), (17.66, "shrug"), (26.6, "thumb")], [(0, "neutral"), (17.66, "worried"), (26.6, "happy")], look=-0.6)
+        show(c, t, k(t0), 140, 960 + i * 60, L("• " + s, 44, DGRAY), anim="up")
+    show(c, t, k(26.6), 560, 1030, sc(check_icon, 36), anim="pop")
+    show(c, t, k(26.8), 610, 1030, L("dinheiro na hora", 44, GREEN, MARKER), anim="left", d=0.3)
+    ana(c, t, 870, 0.45, [(0, "stand"), (17.66, "shrug"), (24.6, "head"), (k(26.6), "thumb")], [(0, "neutral"), (17.66, "worried"), (24.6, "shocked"), (k(26.6), "happy")], look=-0.6)
 
 
 def s03(c, t):  # 28.7 - 43.3  Bruno vende para particular
@@ -177,7 +182,14 @@ def s07(c, t):  # 66.2 - fim  pergunta final
     bruno(c, t, 870, 0.55, [(0, "thumb")], [(0, "grin")]); nome(c, 870, "BRUNO", GREEN)
 
 
-SCENES = [
-    (0.0, 13.5, s01), (13.5, 28.7, s02), (28.7, 43.3, s03), (43.3, 47.9, s04), (47.9, 59.0, s05),
+_SCENES = [
+    (28.7, 43.3, s03), (43.3, 47.9, s04), (47.9, 59.0, s05),
     (59.0, 66.2, s06), (66.2, 999.0, s07),
 ]
+
+
+def _desloca(fn):
+    return lambda c, t: fn(c, t - D)
+
+
+SCENES = [(0.0, 13.5, s01), (13.5, 28.7 + D, s02)] + [(a + D, b + D if b < 900 else b, _desloca(fn)) for a, b, fn in _SCENES]
