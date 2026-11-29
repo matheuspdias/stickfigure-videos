@@ -133,3 +133,4 @@ Prioridade: temas que DIVIDEM OPINIÃO (pedido do Matheus em 09/11/2026). Exempl
 - Política partidária e eleições
 - consorcio-ou-financiamento (28/11/2026): consórcio x financiamento, carro de R$ 80 mil
 - morar-com-os-pais-ate-30 (29/11/2026): morar com os pais até os 30 x sair aos 22
+- horas-pra-pagar-iphone (29/11/2026): horas de trabalho pra pagar um iPhone 18 Pro, Brasil x EUA
