@@ -13,7 +13,8 @@ PINKD = (0.85, 0.30, 0.52)
 PINKL = (1, 0.85, 0.92)
 
 CUT, D = 20.85, 5.12   # frase nova ("se o vendedor perceber que você tem pressa...") encaixada em 20,85 s
-SFX = [(10.54, "tum"), (17.66, "tum"), (44.39 + D, "soft_ding"), (50.23 + D, "tum")]
+D2 = 0.90              # "Diferença: de nove a dezessete mil reais" substituiu "quase nove mil" (0,9 s mais longa)
+SFX = [(10.54, "tum"), (17.66, "tum"), (49.75, "soft_ding"), (50.23 + D + D2, "tum")]
 SFX_SKIP = ("anim:pop", "anim:drop", "anim:stamp", "anim:fade", "anim:up", "anim:left", "anim:right", "arrow", "appear", "key", "transition")
 
 
@@ -129,19 +130,24 @@ def s03(c, t):  # 28.7 - 43.3  Bruno vende para particular
     bruno(c, t, 870, 0.45, [(0, "stand"), (32.1, "think_l"), (36.6, "arms_up")], [(0, "neutral"), (32.1, "think"), (36.6, "grin")], look=-0.6)
 
 
-def s04(c, t):  # 43.3 - 47.9  as duas barras
+def s04(c, t):  # 43.3 - 47.9+D2 (tempo antes do deslocamento D)  as duas barras
     floor(c)
     show(c, t, 43.4, CX, 250, lambda c: ribbon(c, "O MESMO CARRO", NAVY, 60), anim="stamp")
     base, scl = 1000, 9.0 / 1000
-    for t0, x, v, col, lab in ((43.5, 330, 48000, PINKD, "LOJA"), (43.9, 710, 56900, GREEN, "PARTICULAR")):
+    for t0, x, v, col, lab, txt in ((43.5, 330, 48000, PINKD, "LOJA", "R$ 40 a 48 mil"), (43.9, 710, 56900, GREEN, "PARTICULAR", "R$ 56,9 mil")):
         if t > t0:
             h = v * scl * ease_out(prog(t, t0, 0.7))
             rrect(c, x - 110, base - h, 220, h, 12); fs(c, col, 6)
-            show(c, t, t0 + 0.7, x, base - v * scl - 45, MM(brlk(v) if v == 48000 else "R$ 56,9 mil", 52, INK), anim="pop")
+            show(c, t, t0 + 0.7, x, base - v * scl - 45, MM(txt, 48, INK), anim="pop")
             text(c, lab, x, base + 50, 44, MARKER, col)
+    if t > 44.6:   # a faixa que a loja tira quando vê pressa (de 48 até 40 mil)
+        k = ease_out(prog(t, 44.6, 0.6))
+        y0 = base - 48000 * scl
+        c.rectangle(224, y0 + 3, 212, 8000 * scl * k); rgb(c, PINKL); c.fill()
+        line(c, 220, y0 + 8000 * scl, 440, y0 + 8000 * scl, 5, RED)
     line(c, 160, base, 860, base, 6)
-    show(c, t, 44.39, CX, 1130, lambda c: hl(c, "QUASE R$ 9 MIL", 0, 0, 66, LGREEN, GREEN), anim="stamp")
-    show(c, t, 46.2, CX, 1220, T("é o preço da pressa", 48, DGRAY), anim="up")
+    show(c, t, 44.6, CX, 1130, lambda c: hl(c, "DE R$ 9 A 17 MIL", 0, 0, 62, LGREEN, GREEN), anim="stamp")
+    show(c, t, 46.2 + D2, CX, 1220, T("é o preço da pressa", 48, DGRAY), anim="up")
 
 
 def s05(c, t):  # 47.9 - 59.0  o detalhe: golpe do falso intermediário
@@ -182,14 +188,18 @@ def s07(c, t):  # 66.2 - fim  pergunta final
     bruno(c, t, 870, 0.55, [(0, "thumb")], [(0, "grin")]); nome(c, 870, "BRUNO", GREEN)
 
 
-_SCENES = [
-    (28.7, 43.3, s03), (43.3, 47.9, s04), (47.9, 59.0, s05),
-    (59.0, 66.2, s06), (66.2, 999.0, s07),
-]
+_SCENES = [(28.7, 43.3, s03), (43.3, 47.9 + D2, s04)]
+_DEPOIS = [(47.9, 59.0, s05), (59.0, 66.2, s06), (66.2, 999.0, s07)]   # deslocadas por D + D2
 
 
 def _desloca(fn):
     return lambda c, t: fn(c, t - D)
 
 
-SCENES = [(0.0, 13.5, s01), (13.5, 28.7 + D, s02)] + [(a + D, b + D if b < 900 else b, _desloca(fn)) for a, b, fn in _SCENES]
+def _desloca2(fn):
+    return lambda c, t: fn(c, t - D - D2)
+
+
+SCENES = ([(0.0, 13.5, s01), (13.5, 28.7 + D, s02)]
+          + [(a + D, b + D, _desloca(fn)) for a, b, fn in _SCENES]
+          + [(a + D + D2, b + D + D2 if b < 900 else b, _desloca2(fn)) for a, b, fn in _DEPOIS])
