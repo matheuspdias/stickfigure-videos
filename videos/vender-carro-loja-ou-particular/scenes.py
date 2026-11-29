@@ -13,8 +13,8 @@ PINKD = (0.85, 0.30, 0.52)
 PINKL = (1, 0.85, 0.92)
 
 CUT, D = 20.85, 5.12   # frase nova ("se o vendedor perceber que você tem pressa...") encaixada em 20,85 s
-D2 = 0.90              # "Diferença: de nove a dezessete mil reais" substituiu "quase nove mil" (0,9 s mais longa)
-SFX = [(10.54, "tum"), (17.66, "tum"), (49.75, "soft_ding"), (50.23 + D + D2, "tum")]
+D2 = 0.0               # "A diferença vai de nove a dezessete mil" tem o mesmo tamanho da frase original
+SFX = [(10.54, "tum"), (17.66, "tum"), (49.48, "soft_ding"), (50.23 + D + D2, "tum")]
 SFX_SKIP = ("anim:pop", "anim:drop", "anim:stamp", "anim:fade", "anim:up", "anim:left", "anim:right", "arrow", "appear", "key", "transition")
 
 
@@ -140,13 +140,13 @@ def s04(c, t):  # 43.3 - 47.9+D2 (tempo antes do deslocamento D)  as duas barras
             rrect(c, x - 110, base - h, 220, h, 12); fs(c, col, 6)
             show(c, t, t0 + 0.7, x, base - v * scl - 45, MM(txt, 48, INK), anim="pop")
             text(c, lab, x, base + 50, 44, MARKER, col)
-    if t > 44.6:   # a faixa que a loja tira quando vê pressa (de 48 até 40 mil)
-        k = ease_out(prog(t, 44.6, 0.6))
+    if t > 44.4:   # a faixa que a loja tira quando vê pressa (de 48 até 40 mil)
+        k = ease_out(prog(t, 44.4, 0.6))
         y0 = base - 48000 * scl
         c.rectangle(224, y0 + 3, 212, 8000 * scl * k); rgb(c, PINKL); c.fill()
         line(c, 220, y0 + 8000 * scl, 440, y0 + 8000 * scl, 5, RED)
     line(c, 160, base, 860, base, 6)
-    show(c, t, 44.6, CX, 1130, lambda c: hl(c, "DE R$ 9 A 17 MIL", 0, 0, 62, LGREEN, GREEN), anim="stamp")
+    show(c, t, 44.4, CX, 1130, lambda c: hl(c, "DE R$ 9 A 17 MIL", 0, 0, 62, LGREEN, GREEN), anim="stamp")
     show(c, t, 46.2 + D2, CX, 1220, T("é o preço da pressa", 48, DGRAY), anim="up")
 
 
