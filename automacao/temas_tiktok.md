@@ -146,3 +146,8 @@ Prioridade: temas que DIVIDEM OPINIÃO (pedido do Matheus em 09/11/2026). Exempl
 - "cómo pagar deudas más rápido" (599 mil): bola de neve x avalanche
 - "Uber entregas" (31,7 mil, +1.000%): quanto sobra fazendo entrega de moto
 Regra: o termo exato da busca entra na 1ª frase da narração, no título da tela, na capa e na 1ª linha da legenda.
+- reserva-10-mil-paz (30/11/2026): remodelagem de vídeo fora da curva (@mentedagrandeza_, ~690 mil views com 15,8 mil seguidores). Série possível: 10 mil, 50 mil, 100 mil.
+
+## Aprendizado (30/11/2026)
+- Os vídeos de lacuna (compra errada, revenda de carro) não passaram de 200 views: o gancho em forma de busca ("Como lidar com...") é fraco no Para Você, que traz 95% das views.
+- Nova regra: remodelar vídeos fora da curva (views >= 10x os seguidores do perfil, últimos 30 dias). A 1ª frase volta a ser pessoa + valor + consequência; o termo de busca pode vir depois.
