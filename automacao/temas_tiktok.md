@@ -153,3 +153,4 @@ Regra: o termo exato da busca entra na 1ª frase da narração, no título da te
 - Nova regra: remodelar vídeos fora da curva (views >= 10x os seguidores do perfil, últimos 30 dias). A 1ª frase volta a ser pessoa + valor + consequência; o termo de busca pode vir depois.
 - primeiros-100-mil-v2 (01/12/2026): remodelagem vertical nativa do corte "Parte 1 de 4" (~700 mil views). Juros atualizados (0,9% a.m.), 105 s.
 - largou-clt-motoboy (01/12/2026): remodelagem de vídeo fora da curva (O Conselheiro Oculto, 'largou a CLT pra virar motoboy', 19,4 mil curtidas)
+- segunda-parcela-13-2026 (01/12/2026): 2ª parcela do 13º (plano B no captcha), 65 s
