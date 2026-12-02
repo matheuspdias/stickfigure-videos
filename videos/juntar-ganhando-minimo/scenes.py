@@ -136,11 +136,13 @@ def s07(c, t):  # 50.1 - 57.0  e se o aluguel come tudo?
 
 def s08(c, t):  # 57.0 - fim
     floor(c)
-    show(c, t, 57.1, CX, 330, M("QUANTO VOCÊ", 92, NAVY), anim="stamp")
-    show(c, t, 57.6, CX, 440, M("CONSEGUE SEPARAR", 76, NAVY), anim="stamp")
-    show(c, t, 58.4, CX, 550, M("POR MÊS?", 92, GREEN), anim="stamp")
-    show(c, t, 59.22, CX, 700, lambda c: hl(c, "COMENTA AÍ", 0, 0, 82, LYELLOW), anim="stamp")
-    show(c, t, 57.2, 720, 1150, sc(cofre, s=0.7), anim="pop")
+    show(c, t, 57.15, CX, 250, M("VOCÊ TAMBÉM GANHA", 70, NAVY), anim="stamp")
+    show(c, t, 58.0, CX, 340, lambda c: hl(c, "UM SALÁRIO MÍNIMO?", 0, 0, 66, LYELLOW), anim="stamp")
+    show(c, t, 59.24, CX, 500, M("QUANTO VOCÊ", 84, NAVY), anim="stamp")
+    show(c, t, 59.75, CX, 600, M("CONSEGUE GUARDAR", 72, NAVY), anim="stamp")
+    show(c, t, 60.56, CX, 700, M("POR MÊS?", 88, GREEN), anim="stamp")
+    show(c, t, 61.33, CX, 860, lambda c: hl(c, "COMENTA AÍ", 0, 0, 82, LYELLOW), anim="stamp")
+    show(c, t, 57.2, 720, 1180, sc(cofre, s=0.7), anim="pop")
     lucas(c, t, 260, 0.55, [(0, "thumb")], [(0, "grin")], look=0.4); nome(c, 260)
 
 
