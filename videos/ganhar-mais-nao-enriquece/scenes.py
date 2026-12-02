@@ -69,12 +69,13 @@ def s02(c, t):  # 10.2 - 23.9  o aumento e os gastos novos
     show(c, t, 11.0, 300, 400, MM("R$ 3.000", 70, DGRAY), anim="stamp")
     show(c, t, 12.3, 520, 400, lambda c: arrow(c, -50, 0, 50, 0, GREEN, 6), anim="fade")
     show(c, t, 12.5, 760, 400, MM("R$ 6.000", 70, GREEN), anim="stamp")
+    show(c, t, 13.0, CX, 490, T("gastos novos por mês:", 44, DGRAY), anim="up")
     show(c, t, 13.9, 220, 600, sc(car, RED, s=0.55), anim="pop")
-    show(c, t, 14.8, 360, 600, L("carro: - R$ 1.400", 54, RED, MARKER), anim="left", d=0.3)
+    show(c, t, 14.8, 360, 600, L("carro: + R$ 1.400", 54, RED, MARKER), anim="left", d=0.3)
     show(c, t, 17.4, 220, 790, sc(apartment, BLUE, "", 3, s=0.4), anim="pop")
-    show(c, t, 18.85, 360, 770, L("aluguel: - R$ 900", 54, RED, MARKER), anim="left", d=0.3)
+    show(c, t, 18.85, 350, 770, L("aluguel subiu: + R$ 900", 45, RED, MARKER), anim="left", d=0.3)
     show(c, t, 20.7, 220, 950, sc(phone, NAVY, s=0.6), anim="pop")
-    show(c, t, 22.56, 360, 940, L("delivery: - R$ 700", 54, RED, MARKER), anim="left", d=0.3)
+    show(c, t, 22.56, 360, 940, L("delivery: + R$ 700", 54, RED, MARKER), anim="left", d=0.3)
     bruno(c, t, 860, 0.4, [(0, "arms_up"), (13.1, "present_l")], [(0, "grin"), (13.1, "happy")], look=-0.6)
 
 
