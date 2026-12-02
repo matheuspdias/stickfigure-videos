@@ -156,3 +156,4 @@ Regra: o termo exato da busca entra na 1ª frase da narração, no título da te
 - segunda-parcela-13-2026 (01/12/2026): 2ª parcela do 13º (plano B no captcha), 65 s
 - salario-vezes-300 (02/12/2026): remodelagem de vídeo fora da curva (econormalizando, 'multiplica por 93', 10,6 mil curtidas e 6,6 mil salvamentos). Nossa versão: 5 contas e x300 pela regra dos 4%.
 - juntar-ganhando-minimo (02/12/2026): remodelagem (Red, '3 jeitos de juntar dinheiro ganhando salário mínimo', 43,7 mil curtidas)
+- ganhar-mais-nao-enriquece (02/12/2026, 19h): remodelagem (@sobra.br, 'Ganhar mais não te deixa rico', 271 mil views com 26,5 mil seguidores)
