@@ -9,7 +9,7 @@ CX = 520
 FY = 1280
 PINKISH = (1, 0.8, 0.76)
 
-SFX = [(7.0, "tum"), (23.4, "soft_ding"), (26.34, "tum"), (50.09, "tum")]
+SFX = [(6.87, "tum"), (22.6, "soft_ding"), (24.73, "tum"), (47.62, "tum")]
 SFX_SKIP = ("anim:pop", "anim:drop", "anim:stamp", "anim:fade", "anim:up", "anim:left", "anim:right", "arrow", "appear", "key", "transition")
 
 
@@ -62,16 +62,17 @@ def barra(c, t, i, t0, rot, v, lab):
 
 
 # ======================================================================= CENAS
-def s01(c, t):  # 0 - 8.0  gancho
+def s01(c, t):  # 0 - 7.9  gancho (tempo NOVO, sem warp)
     floor(c)
-    show(c, t, -1.0, CX, 250, M("LUCAS, 25 ANOS", 64, ORANGE), anim="stamp")
-    contador(c, t, 0.0, 2.6, 0, 500, CX, 400, 130, GREEN)
-    show(c, t, 3.4, CX, 500, T("por mês", 56, DGRAY), anim="up")
-    show(c, t, 4.57, CX, 660, lambda c: hl(c, "QUANTO ELE TEM AOS 60?", 0, 0, 58, LYELLOW), anim="stamp")
-    show(c, t, 7.0, CX, 780, lambda c: hl(c, "faz a conta comigo", 0, 0, 46, LGREEN, GREEN), anim="stamp")
-    show(c, t, 2.8, 720, 1160, sc(piggy, GOLD, s=0.7), anim="pop")
-    lucas(c, t, 280, 0.52, [(0, "stand"), (2.8, "thumb"), (4.6, "think")], [(0, "neutral"), (2.8, "happy"), (4.6, "think")], look=0.4)
-    nome(c, 280)
+    show(c, t, -1.0, CX, 250, M("E SE VOCÊ GUARDASSE", 62, NAVY), anim="stamp")
+    contador(c, t, 0.0, 1.9, 0, 500, CX, 400, 130, GREEN)
+    show(c, t, 2.13, CX, 500, T("por mês", 56, DGRAY), anim="up")
+    show(c, t, 2.86, CX, 600, lambda c: hl(c, "dos 25 aos 60 anos?", 0, 0, 56, LYELLOW), anim="stamp")
+    show(c, t, 5.33, CX, 740, M("QUANTO IA TER?", 76, ORANGE), anim="stamp")
+    show(c, t, 6.87, CX, 860, lambda c: hl(c, "faz a conta comigo", 0, 0, 46, LGREEN, GREEN), anim="stamp")
+    show(c, t, 1.8, 720, 1160, sc(piggy, GOLD, s=0.7), anim="pop")
+    lucas(c, t, 280, 0.52, [(0, "stand"), (2.1, "thumb"), (5.3, "think")], [(0, "neutral"), (2.1, "happy"), (5.3, "think")], look=0.4)
+    nome(c, 280, "VOCÊ")
 
 
 def s02(c, t):  # 8.0 - 26.2  o crescimento
@@ -97,7 +98,7 @@ def s03(c, t):  # 26.2 - 40.5  calma: inflação e juros
 
 def s04(c, t):  # 40.5 - 53.3  começar aos 35
     floor(c)
-    show(c, t, 40.64, CX, 250, lambda c: ribbon(c, "E SE COMEÇASSE AOS 35?", ORANGE, 52), anim="stamp")
+    show(c, t, 40.64, CX, 250, lambda c: ribbon(c, "E SE COMEÇAR AOS 35?", ORANGE, 52), anim="stamp")
     show(c, t, 41.5, 290, 400, MM("aos 25", 60, NAVY), anim="stamp")
     show(c, t, 41.7, 290, 490, MM("R$ 500 mil", 64, GREEN), anim="stamp")
     show(c, t, 42.8, 750, 400, MM("aos 35", 60, NAVY), anim="stamp")
@@ -129,10 +130,22 @@ def s06(c, t):  # 62.8 - fim
     show(c, t, 64.24, CX, 550, M("POR MÊS?", 92, GREEN), anim="stamp")
     show(c, t, 65.01, CX, 710, lambda c: hl(c, "COMENTA AÍ", 0, 0, 82, LYELLOW), anim="stamp")
     show(c, t, 63.0, 720, 1170, sc(piggy, GOLD, s=0.7), anim="pop")
-    lucas(c, t, 260, 0.55, [(0, "thumb")], [(0, "grin")], look=0.4); nome(c, 260)
+    lucas(c, t, 260, 0.55, [(0, "thumb")], [(0, "grin")], look=0.4); nome(c, 260, "VOCÊ")
 
 
-SCENES = [
-    (0.0, 8.0, s01), (8.0, 26.2, s02), (26.2, 40.5, s03), (40.5, 53.3, s04),
-    (53.3, 62.8, s05), (62.8, 999.0, s06),
-]
+import numpy as _np
+# tempos das cenas s02+ foram escritos para a narração v2; mapeia narração v3 -> v2 por âncoras
+_NEW = [7.9, 8.11, 11.55, 14.54, 16.72, 19.78, 24.73, 28.98, 32.05, 36.53, 38.73, 47.62, 51.12, 55.11, 60.96, 63.01, 70.0]
+_OLD = [8.0, 8.15, 12.03, 15.06, 17.37, 20.41, 26.34, 31.01, 34.04, 38.73, 40.64, 50.09, 53.42, 57.12, 62.96, 65.01, 72.0]
+
+
+def _w(fn):
+    return lambda c, t: fn(c, float(_np.interp(t, _NEW, _OLD)))
+
+
+def _n(t_old):
+    return float(_np.interp(t_old, _OLD, _NEW))
+
+
+SCENES = [(0.0, 7.9, s01)] + [(_n(a), (_n(b) if b < 900 else 999.0), _w(f)) for a, b, f in (
+    (8.0, 26.2, s02), (26.2, 40.5, s03), (40.5, 53.3, s04), (53.3, 62.8, s05), (62.8, 999.0, s06))]
