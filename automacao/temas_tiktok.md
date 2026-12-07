@@ -159,3 +159,4 @@ Regra: o termo exato da busca entra na 1ª frase da narração, no título da te
 - ganhar-mais-nao-enriquece (02/12/2026, 19h): remodelagem (@sobra.br, 'Ganhar mais não te deixa rico', 271 mil views com 26,5 mil seguidores)
 - tv-a-vista-ou-parcelado (03/12/2026, manhã): remodelagem (@sobra.br, 'A Carla quer uma TV de 3 mil', 92,8 mil views com 26,8 mil seguidores)
 - guardar-500-por-mes (03/12/2026): remodelagem (@chicoinvestidor_, 'E se você guardasse R$ 500 por mês?', 244 mil views com 1.911 seguidores)
+- sociedade-com-amigo (07/12/2026): remodelagem (@uborgeess, 'Sozinho você vai mais rápido... no dinheiro é o contrário', 568 mil views com 26 mil seguidores em 1 dia)
