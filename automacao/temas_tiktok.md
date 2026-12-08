@@ -163,3 +163,4 @@ Regra: o termo exato da busca entra na 1ª frase da narração, no título da te
 - gastos-invisiveis (07/12/2026, 18h): remodelagem (Red, 'Como parar de gastar à toa', 547 mil views com 101 mil seguidores, 19,5 mil salvamentos)
 - quanto-custa-um-bebe (08/12/2026, manhã): remodelagem (@escaleno_, 'Quanto um bebê gasta por mês?', 844 mil views, 16,4 mil compartilhamentos; Chrome desconectado, tema de busca anterior)
 - quem-paga-o-aluguel (08/12/2026, manhã): remodelagem (@uborgeess, 'Ele ganha R$ 5 mil, ela R$ 2 mil. Quem paga o aluguel?'); Matheus recusou o tema do bebê
+- rico-passa-no-cartao (08/12/2026): remodelagem (Red, 'O rico faz o banco trabalhar pra ele', 873 mil views com 101 mil seguidores, 31 mil salvamentos); roteiro colado na legenda do original
