@@ -162,3 +162,4 @@ Regra: o termo exato da busca entra na 1ª frase da narração, no título da te
 - sociedade-com-amigo (07/12/2026): remodelagem (@uborgeess, 'Sozinho você vai mais rápido... no dinheiro é o contrário', 568 mil views com 26 mil seguidores em 1 dia)
 - gastos-invisiveis (07/12/2026, 18h): remodelagem (Red, 'Como parar de gastar à toa', 547 mil views com 101 mil seguidores, 19,5 mil salvamentos)
 - quanto-custa-um-bebe (08/12/2026, manhã): remodelagem (@escaleno_, 'Quanto um bebê gasta por mês?', 844 mil views, 16,4 mil compartilhamentos; Chrome desconectado, tema de busca anterior)
+- quem-paga-o-aluguel (08/12/2026, manhã): remodelagem (@uborgeess, 'Ele ganha R$ 5 mil, ela R$ 2 mil. Quem paga o aluguel?'); Matheus recusou o tema do bebê
