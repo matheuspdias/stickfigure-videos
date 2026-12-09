@@ -165,3 +165,4 @@ Regra: o termo exato da busca entra na 1ª frase da narração, no título da te
 - quem-paga-o-aluguel (08/12/2026, manhã): remodelagem (@uborgeess, 'Ele ganha R$ 5 mil, ela R$ 2 mil. Quem paga o aluguel?'); Matheus recusou o tema do bebê
 - rico-passa-no-cartao (08/12/2026): remodelagem (Red, 'O rico faz o banco trabalhar pra ele', 873 mil views com 101 mil seguidores, 31 mil salvamentos); roteiro colado na legenda do original
 - bola-de-neve-500 (09/12/2026, manhã): remodelagem (@eusoarezx, 'A bola de neve dos investimentos', 238 mil views com 1.975 seguidores); gancho 3 escolhido pelo Matheus (salário mínimo sem trabalhar)
+- primeiros-100-mil-v3 (09/12/2026): remodelagem do nosso vídeo de 748 mil views com taxas de hoje (Selic 13,75%, ~0,92% a.m. líquido) e inflação no fim (1 milhão em 21 anos = ~R$ 386 mil de hoje; aporte corrigido: 28 anos e 9 meses); 128 s
