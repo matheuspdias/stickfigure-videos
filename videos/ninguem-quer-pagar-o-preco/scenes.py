@@ -1,4 +1,4 @@
-"""Ninguém quer pagar o preço. Só TikTok: vertical 1080x1920, ~67,2 s, ESTILO ESCURO (teste, 1º do canal).
+"""Ninguém quer pagar o preço. Só TikTok: vertical 1080x1920, ~67,2 s, ESTILO CADERNO (fundo claro).
 Roteiro do Matheus, inspirado no tom do @sobra.br ("Seja obcecado...", 658 mil views): fundo noturno, traço branco,
 frases fortes grandes. Contas em contas.py (R$ 1.500/mês -> 100 mil em ~4 anos e 5 meses; R$ 50/h x 2 h x 22 dias = R$ 2.200)."""
 from engine import *  # noqa
@@ -9,20 +9,16 @@ VERTICAL = True
 CX = 520
 FY = 1280
 NIGHT = (0.07, 0.08, 0.10)
-WHITE = (0.95, 0.95, 0.95)
-SOFT = (0.62, 0.64, 0.68)
-LAMP = (1.0, 0.82, 0.35)
-engine.INK = WHITE  # traço branco nos bonecos e objetos
+WHITE = NAVY
+SOFT = DGRAY
+LAMP = GOLD
 
 SFX = [(7.3, "tum"), (13.22, "tum"), (46.05, "soft_ding"), (62.4, "tum")]
 SFX_SKIP = ("anim:pop", "anim:drop", "anim:stamp", "anim:fade", "anim:up", "anim:left", "anim:right", "arrow", "appear", "key", "transition")
 
 
 def fundo(c, t):
-    rgb(c, NIGHT); c.paint()
-    for i, (x, w, h) in enumerate(((60, 110, 360), (190, 90, 470), (300, 130, 300), (760, 120, 420), (900, 100, 330))):
-        c.rectangle(x, FY - h, w, h); rgb(c, (0.11, 0.12, 0.15)); c.fill()
-    line(c, 40, FY + 6, 1040, FY + 6, 4, (0.25, 0.26, 0.30))
+    line(c, 40, FY + 6, 1040, FY + 6, 4, LGRAY)
 
 
 def W(s, size=60, col=WHITE, font=MARKER):
@@ -50,16 +46,14 @@ def voce(c, t, x, s, poses, exprs, **kw):
 def mesa(c, t, x=760):
     """Mesa com luminária acesa: a cena de quem trabalha à noite."""
     c.save(); c.translate(x, FY)
-    c.new_path(); c.move_to(-60, -330); c.line_to(-190, -170); c.line_to(70, -170); c.close_path()
-    rgb(c, (1.0, 0.85, 0.45)); c.paint_with_alpha(0) if False else None
     c.save(); c.push_group()
-    c.move_to(-60, -330); c.line_to(-200, -165); c.line_to(80, -165); c.close_path(); rgb(c, LAMP); c.fill()
-    c.pop_group_to_source(); c.paint_with_alpha(0.12 + 0.03 * math.sin(t * 3)); c.restore()
-    line(c, -200, -165, 120, -165, 8, WHITE)
-    line(c, -180, -165, -180, 0, 6, WHITE); line(c, 100, -165, 100, 0, 6, WHITE)
-    line(c, -60, -165, -60, -330, 5, WHITE); line(c, -60, -330, -20, -350, 5, WHITE)
-    rrect(c, -40, -370, 60, 30, 8); fs(c, LAMP, 4, WHITE)
-    rrect(c, -150, -235, 110, 70, 6); fs(c, (0.2, 0.3, 0.45), 4, WHITE)
+    c.move_to(-60, -330); c.line_to(-200, -165); c.line_to(80, -165); c.close_path(); rgb(c, (1.0, 0.85, 0.35)); c.fill()
+    c.pop_group_to_source(); c.paint_with_alpha(0.25 + 0.05 * math.sin(t * 3)); c.restore()
+    line(c, -200, -165, 120, -165, 8, INK)
+    line(c, -180, -165, -180, 0, 6, INK); line(c, 100, -165, 100, 0, 6, INK)
+    line(c, -60, -165, -60, -330, 5, INK); line(c, -60, -330, -20, -350, 5, INK)
+    rrect(c, -40, -370, 60, 30, 8); fs(c, GOLD, 4)
+    rrect(c, -150, -235, 110, 70, 6); fs(c, LBLUE, 4)
     c.restore()
 
 
