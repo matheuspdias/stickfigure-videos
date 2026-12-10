@@ -167,3 +167,4 @@ Regra: o termo exato da busca entra na 1ª frase da narração, no título da te
 - bola-de-neve-500 (09/12/2026, manhã): remodelagem (@eusoarezx, 'A bola de neve dos investimentos', 238 mil views com 1.975 seguidores); gancho 3 escolhido pelo Matheus (salário mínimo sem trabalhar)
 - primeiros-100-mil-v3 (09/12/2026): remodelagem do nosso vídeo de 748 mil views com taxas de hoje (Selic 13,75%, ~0,92% a.m. líquido) e inflação no fim (1 milhão em 21 anos = ~R$ 386 mil de hoje; aporte corrigido: 28 anos e 9 meses); 128 s
 - cdi-ou-dividendos (10/12/2026): remodelagem (@relatafatos, 'CDI ou Dividendos?', 78 mil views com 11,8 mil seguidores)
+- solteiro-ou-morar-junto (10/12/2026, tarde): remodelagem (@uborgeess, 'Casar, morar junto ou ficar solteiro', 216 mil views com 30 mil seguidores)
