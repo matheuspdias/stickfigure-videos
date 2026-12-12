@@ -170,3 +170,4 @@ Regra: o termo exato da busca entra na 1ª frase da narração, no título da te
 - solteiro-ou-morar-junto (10/12/2026, tarde): remodelagem (@uborgeess, 'Casar, morar junto ou ficar solteiro', 216 mil views com 30 mil seguidores)
 - ninguem-quer-pagar-o-preco (11/12/2026, manhã): roteiro do Matheus (provocação 'ninguém quer pagar o preço' + conta da habilidade R$ 50/h x 2h x 22 dias), testado no estilo escuro e trocado pro caderno a pedido do Matheus ("não precisa do fundo preto"), inspirado no tom do @sobra.br 'Seja obcecado' (658 mil views); sem o gancho 'faz a conta comigo'
 - nota-dez-ou-o-que-faltava (11/12/2026): remodelagem provocativa (@nexveria_, 'O nota dez ou o que faltava?', 3,4 mi de views com 103 mil seguidores, 72 mil compartilhamentos)
+- habitos-de-pobreza (12/12/2026, manhã): remodelagem provocativa (@cash.metality, 'hábitos de POBRESA', 895 mil views com 40,6 mil seguidores), com o preço de cada hábito por ano
