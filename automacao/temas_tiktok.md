@@ -172,3 +172,5 @@ Regra: o termo exato da busca entra na 1ª frase da narração, no título da te
 - nota-dez-ou-o-que-faltava (11/12/2026): remodelagem provocativa (@nexveria_, 'O nota dez ou o que faltava?', 3,4 mi de views com 103 mil seguidores, 72 mil compartilhamentos)
 - habitos-de-pobreza (12/12/2026, manhã): remodelagem provocativa (@cash.metality, 'hábitos de POBRESA', 895 mil views com 40,6 mil seguidores), com o preço de cada hábito por ano
 - aluguel-vs-financiamento (14/12/2026): ideia do Matheus, FORMATO NOVO (luta com placar em 4 rounds); aluguel = parcela em SP -> 2 x 1 pro financiamento; fim pede 'tem coragem de dizer por que prefere alugar ou comprar?'
+
+- 15/12/2026, sair-do-ciclo-3-passos (checklist salvável, no estilo do "quando o pagamento cair"): "Mais um ano terminando e você não tem nada guardado?" Os 3 passos são 10% automático, pagar o que tem dono e cortar 1 gasto. R$ 300/mês vira R$ 3.127 em 10 meses. 67,8 s.
