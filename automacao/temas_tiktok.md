@@ -176,3 +176,5 @@ Regra: o termo exato da busca entra na 1ª frase da narração, no título da te
 - 15/12/2026, sair-do-ciclo-3-passos (checklist salvável, no estilo do "quando o pagamento cair"): "Mais um ano terminando e você não tem nada guardado?" Os 3 passos são 10% automático, pagar o que tem dono e cortar 1 gasto. R$ 300/mês vira R$ 3.127 em 10 meses. 67,8 s.
 
 - 15/12/2026, desafio-52-semanas (remodel de @habito.financeiro "juntar R$ 7.000 em 2027", 5,4 mi views, 28x os seguidores): cartela de 52 semanas (5 a 260) que vai sendo preenchida. Total R$ 6.890, com rendimento ~R$ 7.144; ao contrário (260 primeiro, com o 13º) ~R$ 7.405. 74,5 s.
+
+- 17/12/2026, dez-reais-por-dia (remodel de @ninguemteconta02, 199 mil views em 3 dias, 115x os seguidores): R$ 10/dia = R$ 300/mês num CDB 100% do CDI. Em 30 anos, R$ 846 mil (R$ 108 mil do bolso); o último ano rende R$ 87 mil; com a inflação, ~R$ 220 mil de hoje. Gráfico de 30 barras bolso/juros. 71,3 s.

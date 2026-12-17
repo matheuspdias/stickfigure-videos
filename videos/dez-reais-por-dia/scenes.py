@@ -1,239 +1,175 @@
-"""R$ 10 por dia te deixa milionário? Só TikTok: vertical nativo 1080x1920, 72,3 s.
-Narração Calm Carlos (HeyGen, ElevenLabs v4), 1 bloco. Legendas palavra por palavra queimadas pelo tiktok.py.
-Premissa do vídeo "primeiros 100 mil": 0,8% a.m. líquido, R$ 300 por mês (contas no roteiro.txt).
-Layout como o de amortizacao-mcmv: pés em y=1230 e tudo deslocado +60 (SHIFT)."""
+"""10 reais por dia (remodel de @ninguemteconta02). Só TikTok: vertical 1080x1920, ~71,3 s, ESTILO CADERNO.
+Gráfico de 30 barras (uma por ano), cada uma dividida em "do seu bolso" (dourado) e "juros" (verde), crescendo com a
+narração, e o patrimônio no topo. Contas em contas.py."""
 from engine import *  # noqa
 
 VERTICAL = True
 
 CX = 520
-FY = 1230
-SHIFT = 60
+PINKISH = (1, 0.8, 0.76)
+LGOLD = (1, 0.9, 0.6)
 
-SFX = [(3.85, "tum"), (27.6, "tum"), (41.6, "tum"), (67.45, "tum")]
+SFX = [(7.94, "soft_ding"), (18.68, "tum"), (30.9, "tum"), (45.04, "soft_ding"), (52.5, "tum")]
 SFX_SKIP = ("anim:pop", "anim:drop", "anim:stamp", "anim:fade", "anim:up", "anim:left", "anim:right", "arrow", "appear", "key", "transition")
 
+_IM = (1 + 0.1365 * 0.85) ** (1 / 12) - 1
+SALDO = [0.0]
+_s = 0.0
+for _m in range(1, 361):
+    _s = _s * (1 + _IM) + 300
+    if _m % 12 == 0:
+        SALDO.append(_s)
+MAXV = SALDO[30]
 
-def floor(c):
-    line(c, 40, FY + 6, 1040, FY + 6, 4, LGRAY)
-
-
-def L(s, size=50, col=INK, font=HAND):
-    return lambda c: text(c, s, 0, 0, size, font, col, align="l")
-
-
-def stamp_txt(s, col=RED, size=78):
-    def f(c):
-        w = text_w(c, s, size) + 50
-        c.save(); c.rotate(-0.08)
-        rrect(c, -w / 2, -size * 0.75, w, size * 1.5, 12)
-        rgb(c, col); c.set_line_width(9); c.stroke()
-        text(c, s, 0, 0, size, MARKER, col)
-        c.restore()
-    return f
+BX0, BW, BGAP, BASE, BH = 120, 24, 3, 900, 440
 
 
-# --------------------------------------------------------------- gráfico da curva
-R = 0.008
-P = 300.0
+def clamp(v, a, b):
+    return max(a, min(b, v))
 
 
-def fv(m):
-    return P * ((1 + R) ** m - 1) / R
+def MM(s, size=60, col=INK):
+    return lambda c: text(c, s, 0, 0, size, MARKER, col)
 
 
-GX0, GX1, GY0, GY1 = 110, 790, 1100, 470   # eixo: x de 0 a 420 meses, y de 0 a 1,03 milhão
-VMAX = fv(420)
+def reais(v):
+    return "R$ " + "{:,}".format(int(round(v))).replace(",", ".")
 
 
-def gx(m):
-    return GX0 + (GX1 - GX0) * m / 420
+def anos(t):
+    if t < 18.68: return 0
+    n = ease_out(prog(t, 18.68, 0.6))
+    if t >= 23.35: n = 1 + 9 * ease_io(prog(t, 23.35, 1.1))
+    if t >= 28.22: n = 10 + 10 * ease_io(prog(t, 28.22, 1.1))
+    if t >= 30.9: n = 20 + 10 * ease_io(prog(t, 30.9, 1.3))
+    return n
 
 
-def gy(v):
-    return GY0 - (GY0 - GY1) * v / VMAX
+def saldo_em(n):
+    k = int(n)
+    if k >= 30: return SALDO[30]
+    return SALDO[k] + (SALDO[k + 1] - SALDO[k]) * (n - k)
 
 
-# (t, mês): a curva anda junto com a narração e para em cada degrau
-CURVE_KEYS = [(15.7, 0), (16.6, 120), (19.1, 120), (19.9, 240), (22.3, 240), (23.3, 360), (25.6, 360), (27.5, 420)]
+def bar_x(i):
+    return BX0 + i * (BW + BGAP)
 
 
-def curve_month(t):
-    if t <= CURVE_KEYS[0][0]:
-        return 0
-    for (t0, m0), (t1, m1) in zip(CURVE_KEYS, CURVE_KEYS[1:]):
-        if t <= t1:
-            return m0 + (m1 - m0) * ease_io((t - t0) / (t1 - t0)) if t1 > t0 else m1
-    return 420
+def caixa(c, t):
+    rrect(c, 110, 270, 820, 110, 22); fs(c, (1, 1, 1), 5)
+    if t < 15.0:
+        lab, val, col = ("GASTANDO", "R$ 10/dia", RED) if t < 7.94 else ("GUARDANDO", "R$ 10/dia", GOLD)
+        if t >= 10.67: val = "R$ 300/mês"
+        if t >= 13.3: val = "R$ 3.600/ano"
+    elif t < 52.5:
+        n = anos(t)
+        lab = "PATRIMÔNIO" if n < 0.01 else "EM %d ANO%s" % (max(1, round(n)), "S" if round(n) > 1 else "")
+        val, col = reais(saldo_em(n)), GREEN
+    else:
+        lab, col = "VALOR DE HOJE", NAVY
+        val = reais(MAXV - (MAXV - 219609) * ease_io(prog(t, 57.4, 1.0))) if t >= 57.4 else reais(MAXV)
+    text(c, lab, 140, 340, 38, MARKER, DGRAY, align="l")
+    text(c, val, 900, 347, 66, MARKER, col, align="r")
 
 
-def axes(c):
-    line(c, GX0, GY0, GX1 + 40, GY0, 6)
-    line(c, GX0, GY0, GX0, GY1 - 40, 6)
-    for m, lab in ((120, "10"), (240, "20"), (360, "30"), (420, "35")):
-        line(c, gx(m), GY0 - 10, gx(m), GY0 + 10, 5)
-        text(c, lab, gx(m), GY0 + 45, 44, MARKER, DGRAY)
-    text(c, "anos", GX0 + 20, GY0 + 45, 40, HAND, DGRAY, align="l")
-
-
-def draw_curve(c, m_end, col=GREEN, lw=11):
-    if m_end <= 0:
+def grafico(c, t):
+    if t < 15.0:
         return
-    n = max(2, int(m_end / 3))
-    c.move_to(gx(0), gy(0))
-    for i in range(1, n + 1):
-        m = m_end * i / n
-        c.line_to(gx(m), gy(fv(m)))
-    rgb(c, col); c.set_line_width(lw); c.set_line_cap(1); c.set_line_join(1); c.stroke()
+    a = ease_out(prog(t, 15.0, 0.5))
+    line(c, BX0 - 10, BASE, BX0 - 10 + 830 * a, BASE, 5, INK)
+    for yr in (1, 10, 20, 30):
+        if t > 15.3:
+            text(c, "%d" % yr, bar_x(yr - 1) + BW / 2, BASE + 45, 34, MARKER, DGRAY)
+    n = anos(t)
+    for i in range(30):
+        f = clamp(n - i, 0, 1)
+        if f <= 0:
+            break
+        v = SALDO[i + 1] * f
+        ap = min(v, 3600 * (i + 1) * f)
+        x = bar_x(i)
+        h_tot, h_ap = max(3, v / MAXV * BH), max(3, ap / MAXV * BH)
+        rect_y = BASE - h_tot
+        rrect(c, x, rect_y, BW, h_tot, 4); rgb(c, GREEN); c.fill_preserve(); rgb(c, INK); c.set_line_width(2); c.stroke()
+        rrect(c, x, BASE - h_ap, BW, h_ap, 3); rgb(c, GOLD); c.fill_preserve(); rgb(c, INK); c.set_line_width(2); c.stroke()
+    # legenda
+    if t > 19.5:
+        rrect(c, 140, 440, 30, 30, 5); rgb(c, GOLD); c.fill()
+        text(c, "do seu bolso", 182, 466, 36, HAND, INK, align="l")
+        rrect(c, 140, 490, 30, 30, 5); rgb(c, GREEN); c.fill()
+        text(c, "juros", 182, 516, 36, HAND, INK, align="l")
+    # destaques
+    if 40.36 <= t < 45.0:
+        x = bar_x(6); k = ease_out_back(prog(t, 40.36, 0.4))
+        rrect(c, x - 8, BASE - SALDO[7] / MAXV * BH - 14, BW + 16, SALDO[7] / MAXV * BH + 20, 8)
+        rgb(c, RED); c.set_line_width(5 * k); c.stroke()
+        show(c, t, 40.5, bar_x(6) + 10, BASE - 120, MM("ano 7", 38, RED), anim="pop")
+    if 45.04 <= t < 52.4:
+        x = bar_x(29)
+        rrect(c, x - 8, BASE - BH - 14, BW + 16, (SALDO[30] - SALDO[29]) / MAXV * BH + 24, 8)
+        rgb(c, RED); c.set_line_width(5); c.stroke()
+    if 49.01 <= t < 52.4:
+        k = ease_out(prog(t, 49.01, 0.4))
+        x0, x1 = bar_x(0), bar_x(9) + BW
+        line(c, x0, BASE - 90, x0 + (x1 - x0) * k, BASE - 90, 5, NAVY)
+        show(c, t, 49.3, (x0 + x1) / 2, BASE - 115, MM("10 primeiros anos", 32, NAVY), anim="pop")
 
 
-def dot(m, col=GREEN):
-    return lambda c: circle(c, 0, 0, 16, col, 5)
+def detalhe(c, t):
+    if t < 15.0:
+        show(c, t, -1.0, CX, 560, MM("R$ 10", 170, RED), anim="stamp")
+        for j, (dx, t0) in enumerate(((-280, -0.7), (260, 0.2), (-200, 1.1), (240, 2.0), (-260, 2.9))):
+            k = prog(t, t0, 1.6)
+            if 0 < k < 1:
+                c.save(); c.translate(CX + dx * k, 600 + 380 * k * k); c.rotate((0.6 if dx > 0 else -0.6) * k)
+                c.scale(0.85, 0.85); bill(c); c.restore()
+        show(c, t, 3.41, 230, 800, sc(sandwich, s=0.9), anim="pop")
+        show(c, t, 4.35, 520, 800, MM("café", 64, INK), anim="pop")
+        show(c, t, 5.21, 800, 800, sc(car, RED, s=0.55), anim="pop")
+        show(c, t, 6.74, CX, 960, T("parece nada...", 56, DGRAY), anim="up")
+        show(c, t, 7.94, CX, 1080, lambda c: hl(c, "E SE FOSSE GUARDADO?", 0, 0, 58, LYELLOW), anim="stamp")
+        show(c, t, 10.67, CX, 1200, sc(piggy, GOLD, s=0.7), anim="pop")
+        return
+    if t < 18.6:
+        show(c, t, 15.01, CX, 1060, T("num CDB 100% do CDI", 52, DGRAY), anim="up")
+        return
+    if t < 37.4:
+        show(c, t, 21.67, CX, 1050, T("quase nenhuma diferença", 46, DGRAY), anim="up") if t < 23.3 else None
+        if 26.25 <= t < 28.2:
+            show(c, t, 26.25, CX, 1050, lambda c: hl(c, "você colocou só R$ 36 mil", 0, 0, 48, LGOLD), anim="stamp")
+        if t >= 34.77:
+            show(c, t, 34.77, CX, 1050, T("do seu bolso:", 48, DGRAY), anim="up")
+            show(c, t, 36.22, CX, 1140, lambda c: hl(c, "só R$ 108 mil", 0, 0, 62, LGOLD), anim="stamp")
+        return
+    if t < 52.4:
+        show(c, t, 37.46, CX, 1010, T("no começo é devagar", 48, DGRAY), anim="up") if t < 45.0 else None
+        if 41.3 <= t < 45.0:
+            show(c, t, 41.3, CX, 1100, lambda c: hl(c, "juros do ano > o que você guarda", 0, 0, 44, LGREEN, GREEN), anim="stamp")
+        if t >= 45.04:
+            show(c, t, 45.04, CX, 1010, T("só o último ano rende:", 48, DGRAY), anim="up")
+            show(c, t, 47.26, CX, 1110, MM("R$ 87 MIL", 96, GREEN), anim="stamp")
+            show(c, t, 49.01, CX, 1210, lambda c: hl(c, "3x os 10 primeiros anos juntos", 0, 0, 42, LYELLOW), anim="stamp")
+        return
+    if t < 62.9:
+        show(c, t, 52.5, CX, 1010, M("SENDO HONESTO:", 56, RED), anim="stamp")
+        show(c, t, 54.12, CX, 1090, T("com a inflação, 846 mil valem", 46, INK), anim="up")
+        show(c, t, 57.53, CX, 1180, MM("uns R$ 220 mil de hoje", 54, NAVY), anim="stamp")
+        show(c, t, 59.49, CX, 1270, T("e saiu de um café por dia", 46, DGRAY), anim="up")
+        return
+    if t < 67.9:
+        show(c, t, 63.01, CX, 1030, T("o segredo não é o valor", 52, DGRAY), anim="up")
+        show(c, t, 64.97, CX, 1140, lambda c: hl(c, "É O TEMPO", 0, 0, 84, LYELLOW), anim="stamp")
+        return
+    show(c, t, 67.96, CX, 1010, M("QUANTO VOCÊ GUARDA", 56, NAVY), anim="stamp")
+    show(c, t, 69.32, CX, 1100, M("POR DIA?", 76, RED), anim="stamp")
+    show(c, t, 70.35, CX, 1230, lambda c: hl(c, "COMENTA AÍ", 0, 0, 78, LYELLOW), anim="stamp")
 
 
-# ======================================================================= CENAS
-def s01(c, t):  # 0 - 5.3  gancho
-    floor(c)
-    show(c, t, 0.0, CX, 290, lambda c: hl(c, "R$ 10 por dia", 0, 0, 96, LYELLOW), anim="stamp", d=0.3)
-    show(c, t, 1.6, 300, 930, group(sc(sandwich, s=1.1), at(0, 150, T("um lanche", 52, DGRAY))), anim="pop")
-    show(c, t, 3.85, CX, 500, M("R$ 1 MILHÃO", 128, GREEN), anim="stamp", d=0.35)
-    show(c, t, 4.3, CX, 630, T("pode virar isso?", 56, DGRAY), anim="up")
-    hero(c, t, 760, FY, 0.85, [(0, "present_l"), (3.85, "arms_up")], [(0, "confident"), (3.85, "shocked")],
-         appear=0.0, look=-0.4)
+def cena(c, t):
+    text(c, "R$ 10 POR DIA", CX, 220, 64, MARKER, NAVY)
+    caixa(c, t)
+    grafico(c, t)
+    detalhe(c, t)
 
 
-def s02(c, t):  # 5.3 - 15.6  R$ 300 por mês, 0,8% ao mês
-    floor(c)
-    show(c, t, 5.5, CX, 260, M("R$ 10 x 30 dias", 78, NAVY), anim="up")
-    show(c, t, 7.0, CX, 390, lambda c: hl(c, "= R$ 300 por mês", 0, 0, 80, LGREEN), anim="stamp")
-    show(c, t, 6.4, 230, 690, lambda c: calendar(c, "30"), anim="pop")
-    show(c, t, 9.3, 590, 600, T("investindo, rendendo:", 46, DGRAY), anim="fade")
-    show(c, t, 10.5, 590, 700, lambda c: hl(c, "0,8% ao mês", 0, 0, 72, LYELLOW), anim="stamp")
-    show(c, t, 12.6, 590, 800, T("(já sem o imposto)", 44, DGRAY), anim="up")
-    show(c, t, 14.0, 590, 920, M("uns 10% ao ano", 62, GREEN), anim="pop")
-    hero(c, t, 870, FY, 0.5, [(0, "relax"), (7.0, "thumb"), (10.5, "present_l")], [(0, "neutral"), (7.0, "happy")],
-         prop=("r", prop_calculator), look=-1)
-
-
-def s03(c, t):  # 15.6 - 29.1  a escada: 10, 20, 30 e 35 anos
-    floor(c)
-    title(c, t, 15.7, "R$ 300 por mês, investidos", y=260, size=62)
-    axes(c)
-    m = curve_month(t)
-    draw_curve(c, m)
-    if m > 0:
-        circle(c, gx(m), gy(fv(m)), 14, GREEN, 5)
-    show(c, t, 16.4, gx(120) - 30, gy(fv(120)) - 80, M("R$ 60 mil", 52), anim="pop")
-    show(c, t, 19.7, gx(240) - 150, gy(fv(240)) - 75, M("R$ 216 mil", 56), anim="pop")
-    show(c, t, 23.4, gx(360) - 230, gy(fv(360)) - 60, M("R$ 620 mil", 62), anim="pop")
-    show(c, t, 27.6, 480, 400, lambda c: hl(c, "R$ 1 MILHÃO", 0, 0, 92, LGREEN), anim="stamp", d=0.35)
-    hero(c, t, 920, FY, 0.45, [(0, "present_l"), (19.7, "point_lu"), (27.6, "arms_up")],
-         [(0, "neutral"), (19.7, "happy"), (27.6, "grin")], look=-1)
-
-
-def s04(c, t):  # 29.1 - 37.6  a curva acelera
-    floor(c)
-    show(c, t, 29.3, CX, 260, M("Repara na curva", 76, NAVY), anim="up")
-    axes(c)
-    draw_curve(c, 420)
-    # últimos 5 anos: de 623 mil para 1,03 milhão
-    if t > 30.8:
-        k = ease_out(prog(t, 30.8, 0.7))
-        y0, y1 = gy(fv(360)), gy(fv(420))
-        c.save(); c.set_dash([14, 10])
-        line(c, gx(360), y0, GX1 + 20, y0, 4, GREEN)
-        c.restore()
-        line(c, GX1 + 20, y0, GX1 + 20, y0 + (y1 - y0) * k, 12, GREEN)
-    show(c, t, 33.2, 480, 520, group(M("+ R$ 405 mil", 68, GREEN), at(0, 65, T("só nos últimos 5 anos", 44, GREEN))),
-         anim="pop")
-    # primeiros 25 anos: de 0 a 372 mil
-    if t > 35.2:
-        k = ease_out(prog(t, 35.2, 0.6))
-        yt = gy(fv(300))
-        line(c, gx(300), GY0, gx(300), GY0 + (yt - GY0) * k, 12, NAVY)
-        if t > 35.6:
-            circle(c, gx(300), yt, 13, NAVY, 5)
-    show(c, t, 35.7, 330, gy(fv(300)) - 20, group(M("R$ 372 mil", 54, NAVY), at(0, 58, T("em 25 anos", 42, NAVY))),
-         anim="pop")
-    hero(c, t, 920, FY, 0.45, [(0, "think"), (33.2, "point_lu"), (36.8, "head")],
-         [(0, "think"), (33.2, "happy"), (36.8, "shocked")], look=-1)
-
-
-def s05(c, t):  # 37.6 - 47.1  a virada: do bolso x juros
-    floor(c)
-    show(c, t, 37.8, CX, 260, stamp_txt("A PARTE QUE ASSUSTA", RED, 62), anim="stamp")
-    bx, bw, base, htot = 270, 230, 1110, 600
-    hb = htot * 126000 / VMAX
-    line(c, bx - bw / 2 - 30, base, bx + bw / 2 + 30, base, 6)
-    if t > 39.3:   # contorno do milhão inteiro, esperando ser preenchido
-        c.save(); c.set_dash([18, 12])
-        rrect(c, bx - bw / 2, base - htot, bw, htot, 8); rgb(c, GRAY); c.set_line_width(5); c.stroke()
-        c.restore()
-        text(c, "R$ 1 milhão", bx, base - htot - 45, 50, MARKER, DGRAY)
-    if t > 39.7:
-        k = ease_out(prog(t, 39.7, 0.5))
-        rrect(c, bx - bw / 2, base - hb * k, bw, hb * k, 8); fs(c, NAVY, 6)
-    if t > 43.9:
-        k = ease_out(prog(t, 43.9, 1.0))
-        hj = (htot - hb) * k
-        rrect(c, bx - bw / 2, base - hb - hj, bw, hj, 8); fs(c, GREEN, 6)
-    show(c, t, 41.0, 440, base - hb / 2 - 10, group(L("do seu bolso", 44, NAVY), at(0, 52, lambda c: text(
-        c, "R$ 126 mil", 0, 0, 56, MARKER, NAVY, align="l"))), anim="left", d=0.3)
-    show(c, t, 44.9, 440, base - hb - (htot - hb) / 2 - 20, group(L("juros", 46, GREEN), at(0, 58, lambda c: text(
-        c, "R$ 902 mil", 0, 0, 62, MARKER, GREEN, align="l"))), anim="left", d=0.3)
-    show(c, t, 45.6, 560, 370, lambda c: hl(c, "quase 90% = JUROS", 0, 0, 66, LGREEN), anim="stamp")
-    hero(c, t, 920, FY, 0.45, [(0, "relax"), (41.6, "head"), (45.6, "arms_up")],
-         [(0, "neutral"), (41.6, "shocked"), (45.6, "grin")], look=-1)
-
-
-def s06(c, t):  # 47.1 - 53.7  o detalhe honesto
-    floor(c)
-    show(c, t, 47.3, CX, 260, M("Sendo honesto...", 78, NAVY), anim="up")
-    show(c, t, 49.0, 260, 620, group(lambda c: calendar(c, "35"), at(0, 160, T("anos", 50, DGRAY))), anim="pop")
-    show(c, t, 50.9, 650, 620, group(sc(cart, s=1.2), at(0, 160, M("inflação", 54, RED))), anim="pop")
-    show(c, t, 52.3, 450, 900, lambda c: hl(c, "R$ 1 milhão", 0, 0, 70, LYELLOW), anim="stamp")
-    show(c, t, 52.7, 450, 1000, T("vai comprar bem menos que hoje", 44, RED), anim="up")
-    hero(c, t, 900, FY, 0.45, [(0, "present_l"), (51.0, "shrug")], [(0, "neutral"), (51.0, "worried")], look=-1)
-
-
-def s07(c, t):  # 53.7 - 68.2  quem não começa tem zero
-    floor(c)
-    show(c, t, 54.4, 420, 620, group(lambda c: speech(c, 560, 150, -200, 110), T("então não vale a pena", 50)),
-         anim="pop", d=0.3, t1=59.3)
-    show(c, t, 59.7, CX, 260, M("daqui a 35 anos:", 74, NAVY), anim="up")
-    rows = [(63.45, "R$ 1 milhão", 63.85), (64.45, "R$ 600 mil", 65.0), (66.15, "R$ 60 mil", 66.75)]
-    for i, (t0, s, tx) in enumerate(rows):
-        y = 440 + i * 120
-        show(c, t, t0, 600, y, M(s, 64, DGRAY), anim="pop", d=0.3)
-        if t > tx:
-            k = ease_out(prog(t, tx, 0.25))
-            w = 360
-            line(c, 600 - w / 2, y + 18, 600 - w / 2 + w * k, y - 18, 11, RED)
-    show(c, t, 61.85, 600, 860, stamp_txt("R$ 0", RED, 150), anim="stamp", d=0.35)
-    show(c, t, 67.45, 600, 1010, lambda c: hl(c, "TEM ZERO", 0, 0, 70, (1, 0.8, 0.76)), anim="stamp")
-    other(c, t, 230, FY, 0.6, [(0, "shrug"), (59.7, "relax"), (61.85, "head")],
-          [(0, "confident"), (59.7, "neutral"), (61.85, "shocked")], look=0.6)
-
-
-def s08(c, t):  # 68.2 - fim  pergunta final
-    floor(c)
-    show(c, t, 68.4, CX, 280, M("Quantos anos", 92, NAVY), anim="up")
-    show(c, t, 68.9, CX, 400, M("você tem?", 92, NAVY), anim="up")
-    show(c, t, 69.8, 640, 720, group(lambda c: speech(c, 470, 140, -160, 110), M("Comenta aí!", 62, NAVY)), anim="pop")
-    show(c, t, 70.6, 640, 880, T("eu te digo com quantos", 46, DGRAY), anim="fade")
-    show(c, t, 71.0, 640, 940, T("você chega no milhão", 46, DGRAY), anim="fade")
-    hero(c, t, 260, FY, 0.75, [(0, "think"), (69.8, "point_r")], [(0, "think"), (69.8, "grin")], look=1)
-
-
-def _shift(fn):
-    def f(c, t):
-        c.save(); c.translate(0, SHIFT); fn(c, t); c.restore()
-    f.__name__ = fn.__name__
-    return f
-
-
-SCENES = [
-    (0.0, 5.3, s01), (5.3, 15.6, s02), (15.6, 29.1, s03), (29.1, 37.6, s04), (37.6, 47.1, s05),
-    (47.1, 53.7, s06), (53.7, 68.2, s07), (68.2, 999.0, s08),
-]
-SCENES = [(a, b, _shift(f)) for a, b, f in SCENES]
+SCENES = [(0.0, 999.0, cena)]
