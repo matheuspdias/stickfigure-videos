@@ -1,0 +1,17 @@
+{
+ "slug": "gerador-atas-ipi",
+ "voice": "5ad4530af205483a88f32eb317d5328a",
+ "blocos": [
+  "Este é o Gerador de Atas da IPI de Guaianases. Você preenche os campos do lado esquerdo, e a ata vai se escrevendo sozinha do lado direito, já no padrão oficial do livro.",
+  "Na primeira vez, cadastre os dados da igreja: nome, endereço, CNPJ e o número do livro. Logo abaixo ficam os membros do conselho, com título e cargo. Isso fica salvo, então nas próximas atas você não precisa digitar de novo.",
+  "Em Documento, você escolhe se vai fazer uma ata, um termo de abertura ou um termo de encerramento. E pode ver a ata em texto corrido, que é o formato oficial, ou em tópicos, que fica mais fácil de ler.",
+  "Depois vêm os dados da reunião: número, data, se é ordinária ou extraordinária, o local, quem presidiu e quem secretariou. Os presentes é só marcar. Quem ficar desmarcado entra sozinho como ausente.",
+  "Se quiser, coloque um subtítulo, como Culto da Reforma Protestante. Repare que ele já aparece no texto da ata, na mesma hora.",
+  "Na abertura vão o horário, a leitura bíblica e quem fez a oração. Na pauta, cada item ganha a numeração sozinho: um ponto um, um ponto dois, e assim por diante.",
+  "Para os itens que sempre se repetem, como Santa Ceia, visitas ou recebimento por transferência, é só clicar nos atalhos e completar com o nome.",
+  "Nas resoluções funciona do mesmo jeito: o conselho nomeia, convoca assembleia, aprova. Tudo numerado, no mesmo padrão das atas anteriores.",
+  "No encerramento, informe quem propôs, quem orou e o horário de término. As assinaturas dos presentes são montadas automaticamente.",
+  "Terminou? Clique em Baixar PDF. Se preferir, também dá para baixar em Word ou só copiar o texto.",
+  "E pronto: a ata sai completa, com o cabeçalho da igreja, a numeração e o espaço para as assinaturas. É só imprimir e arquivar no livro."
+ ]
+}
