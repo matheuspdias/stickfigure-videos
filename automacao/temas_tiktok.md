@@ -178,3 +178,5 @@ Regra: o termo exato da busca entra na 1ª frase da narração, no título da te
 - 15/12/2026, desafio-52-semanas (remodel de @habito.financeiro "juntar R$ 7.000 em 2027", 5,4 mi views, 28x os seguidores): cartela de 52 semanas (5 a 260) que vai sendo preenchida. Total R$ 6.890, com rendimento ~R$ 7.144; ao contrário (260 primeiro, com o 13º) ~R$ 7.405. 74,5 s.
 
 - 17/12/2026, dez-reais-por-dia (remodel de @ninguemteconta02, 199 mil views em 3 dias, 115x os seguidores): R$ 10/dia = R$ 300/mês num CDB 100% do CDI. Em 30 anos, R$ 846 mil (R$ 108 mil do bolso); o último ano rende R$ 87 mil; com a inflação, ~R$ 220 mil de hoje. Gráfico de 30 barras bolso/juros. 71,3 s.
+
+- 18/12/2026 (postar de manhã), decimo-terceiro-cai-hoje: a 2ª parcela do 13º cai até hoje (o dia 20 é domingo) e vem menor (o INSS do 13º inteiro sai todo dela). R$ 3.000: 1.500/1.251; mínimo: 810/689; R$ 5.000: 2.500/1.998; IR zero até R$ 5 mil. Checklist do contracheque. 65,4 s. 1º vídeo depois da análise de 17/12 (fórmula: situação do momento + contradição + "olha por quê").
