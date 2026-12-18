@@ -180,3 +180,5 @@ Regra: o termo exato da busca entra na 1ª frase da narração, no título da te
 - 17/12/2026, dez-reais-por-dia (remodel de @ninguemteconta02, 199 mil views em 3 dias, 115x os seguidores): R$ 10/dia = R$ 300/mês num CDB 100% do CDI. Em 30 anos, R$ 846 mil (R$ 108 mil do bolso); o último ano rende R$ 87 mil; com a inflação, ~R$ 220 mil de hoje. Gráfico de 30 barras bolso/juros. 71,3 s.
 
 - 18/12/2026 (postar de manhã), decimo-terceiro-cai-hoje: a 2ª parcela do 13º cai até hoje (o dia 20 é domingo) e vem menor (o INSS do 13º inteiro sai todo dela). R$ 3.000: 1.500/1.251; mínimo: 810/689; R$ 5.000: 2.500/1.998; IR zero até R$ 5 mil. Checklist do contracheque. 65,4 s. 1º vídeo depois da análise de 17/12 (fórmula: situação do momento + contradição + "olha por quê").
+
+- 18/12/2026 18h, ferias-janeiro-fevereiro (versão 2027 do ferias-mes-seguinte, 156 mil views): férias de 1 a 30/01 com salário de R$ 3.000. Férias ~R$ 3.631 no fim de dezembro + salário de dezembro R$ 2.751 em 5/jan; em 5/fev ~R$ 0; o normal volta em março. Virada: separar 1 salário pra fevereiro (barra dourada pula pra fevereiro). 69,4 s.
