@@ -192,3 +192,5 @@ O gancho precisa passar em 3 testes:
 2. A primeira frase contradiz o que ele acredita?
 3. A conta depende de uma regra que ele não sabe fazer sozinho (INSS, IR, prazos, financiamento)?
 Fechamento padrão: "Olha por quê" logo depois do gancho.
+
+- 19/12/2026, ferias-coletivas (resposta aos comentários da Joana e da Vanessa no ferias-janeiro-fevereiro): salário de R$ 3.000, empresa parada de 19/12 a 4/01 (17 dias). Férias ~R$ 2.267 antes do Natal; salário de dezembro em 5/jan só R$ 1.800 (18 dias); salário de janeiro em 5/fev R$ 2.700. Menos de 1 ano de empresa: os dias que faltarem viram folga paga. 72,6 s.
