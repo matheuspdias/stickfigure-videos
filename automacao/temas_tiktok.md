@@ -182,3 +182,13 @@ Regra: o termo exato da busca entra na 1ª frase da narração, no título da te
 - 18/12/2026 (postar de manhã), decimo-terceiro-cai-hoje: a 2ª parcela do 13º cai até hoje (o dia 20 é domingo) e vem menor (o INSS do 13º inteiro sai todo dela). R$ 3.000: 1.500/1.251; mínimo: 810/689; R$ 5.000: 2.500/1.998; IR zero até R$ 5 mil. Checklist do contracheque. 65,4 s. 1º vídeo depois da análise de 17/12 (fórmula: situação do momento + contradição + "olha por quê").
 
 - 18/12/2026 18h, ferias-janeiro-fevereiro (versão 2027 do ferias-mes-seguinte, 156 mil views): férias de 1 a 30/01 com salário de R$ 3.000. Férias ~R$ 3.631 no fim de dezembro + salário de dezembro R$ 2.751 em 5/jan; em 5/fev ~R$ 0; o normal volta em março. Virada: separar 1 salário pra fevereiro (barra dourada pula pra fevereiro). 69,4 s.
+
+- 19/12/2026, salario-minimo-2027: o mínimo vai pra R$ 1.743 (MPO, 11/12), mas o salário que cai em janeiro é o de dezembro (R$ 1.621); o 1º com o valor novo cai em 05/02/2027. +R$ 122 bruto, ~R$ 113 líquido, ~R$ 79 só repõem o INPC de 4,89%, ganho real ~R$ 43. Também mudam a aposentadoria de 1 mínimo, o BPC, o piso do seguro-desemprego e o DAS do MEI (R$ 81 -> R$ 87). 69 s.
+
+## Estratégia (decidida em 19/12/2026, depois da análise do Studio)
+Seguir os nossos próprios roteiros da fórmula que funcionou e parar de remodelar outliers de outros nichos.
+O gancho precisa passar em 3 testes:
+1. É uma situação que o espectador vive agora (salário, 13º, férias, aluguel, financiamento, CLT, rescisão)?
+2. A primeira frase contradiz o que ele acredita?
+3. A conta depende de uma regra que ele não sabe fazer sozinho (INSS, IR, prazos, financiamento)?
+Fechamento padrão: "Olha por quê" logo depois do gancho.
