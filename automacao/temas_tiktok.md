@@ -200,3 +200,6 @@ Fechamento padrão: "Olha por quê" logo depois do gancho.
 - 21/12/2026, pis-2027: o abono pago em 2027 é do ano-base 2025, com limite de média de R$ 2.873,87/mês (antes 2 mínimos = R$ 3.036). Quem ganhou entre 2.874 e 3.036 perde até R$ 1.743. Meta de 1,5 mínimo até 2035. Requisitos; 1/12 por mês (~R$ 145); previsão a partir de 15/02. Régua de salário com a faixa vermelha. 80,8 s.
 
 - 21/12/2026 (postar até 23/12), trabalhar-no-natal: 24 e 31/12 são dias comuns (+ R$ 0); 25/12 e 1º/01 são em dobro OU folga. R$ 3.000: + R$ 200 por feriado; mínimo: + R$ 108. 12x36 em geral já compensado (conferir a convenção). Faixa fixa com 4 calendários. 75,4 s.
+
+- 21/12/2026, fgts-preso-2026 (continuação do saque-aniversario-preso com a notícia de 16/12): demitido em 2026 no saque-aniversário só saca a multa; a 2ª liberação valeu até 23/12/2025; a 3ª está EM ESTUDO (levantamento no início de 2027). Alerta de golpe. Pedir a volta agora só vale em jan/2029. Fazer vídeo de atualização quando sair a decisão. 72,3 s.
+- Rendimento (Studio, 21/12/2026): demissão/rescisão é o tema que mais paga por mil views qualificadas (RPM 0,63 "Três colegas" e 0,55 "Os dois demitidos", contra 0,24 do "salário cair").
