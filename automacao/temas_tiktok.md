@@ -203,3 +203,5 @@ Fechamento padrão: "Olha por quê" logo depois do gancho.
 
 - 21/12/2026, fgts-preso-2026 (continuação do saque-aniversario-preso com a notícia de 16/12): demitido em 2026 no saque-aniversário só saca a multa; a 2ª liberação valeu até 23/12/2025; a 3ª está EM ESTUDO (levantamento no início de 2027). Alerta de golpe. Pedir a volta agora só vale em jan/2029. Fazer vídeo de atualização quando sair a decisão. 72,3 s.
 - Rendimento (Studio, 21/12/2026): demissão/rescisão é o tema que mais paga por mil views qualificadas (RPM 0,63 "Três colegas" e 0,55 "Os dois demitidos", contra 0,24 do "salário cair").
+
+- 22/12/2026, vender-10-dias-ferias: no pagamento cai o mesmo (R$ 4.000 x 2.667 + 1.333); o ganho real é o salário dos 10 dias trabalhados (R$ 1.000). 3 regras: máximo 1/3, empresa não obriga, pedido até 15 dias antes do fim do período aquisitivo. Duas barras lado a lado. 76,8 s.
