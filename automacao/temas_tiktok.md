@@ -205,3 +205,11 @@ Fechamento padrão: "Olha por quê" logo depois do gancho.
 - Rendimento (Studio, 21/12/2026): demissão/rescisão é o tema que mais paga por mil views qualificadas (RPM 0,63 "Três colegas" e 0,55 "Os dois demitidos", contra 0,24 do "salário cair").
 
 - 22/12/2026, vender-10-dias-ferias: no pagamento cai o mesmo (R$ 4.000 x 2.667 + 1.333); o ganho real é o salário dos 10 dias trabalhados (R$ 1.000). 3 regras: máximo 1/3, empresa não obriga, pedido até 15 dias antes do fim do período aquisitivo. Duas barras lado a lado. 76,8 s.
+
+- 23/12/2026, demissao-volta-ferias (comentário no pedir-demissao-janeiro): voltou das férias em 3/02 e saiu no dia: R$ 983 - aviso de R$ 3.000 = 0; cumprindo os 30 dias: R$ 4.567. Férias já pagas não se devolvem; aviso só conta na volta; saída é a dispensa por escrito. "Valores antes dos descontos" escrito na tela. 67,8 s.
+
+## Leitura do Studio em 22/12/2026
+- Puxa: DECISÃO que a pessoa vai tomar ("Vai pedir demissão?" 34 mil, "Vai tirar férias?" 20 mil, "Vai vender 10 dias?" 13 mil em 5 h). Não puxa: notícia de benefício (PIS 1,3 mil, salário mínimo 1,2 mil, FGTS preso 142).
+- Segura mais: duas barras lado a lado (vender férias: tempo médio de 27 s, 6,8% até o fim; os outros da semana ficaram entre 12 e 19 s).
+- Escrever "valores antes dos descontos" na tela sempre que a conta for bruta (vieram correções nos comentários).
+- Fila: empresa recusou comprar os 10 dias (resposta ao Tiago); 30 dias x 15 + 15 (comentário do Eliseu).
