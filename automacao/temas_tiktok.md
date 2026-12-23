@@ -213,3 +213,6 @@ Fechamento padrão: "Olha por quê" logo depois do gancho.
 - Segura mais: duas barras lado a lado (vender férias: tempo médio de 27 s, 6,8% até o fim; os outros da semana ficaram entre 12 e 19 s).
 - Escrever "valores antes dos descontos" na tela sempre que a conta for bruta (vieram correções nos comentários).
 - Fila: empresa recusou comprar os 10 dias (resposta ao Tiago); 30 dias x 15 + 15 (comentário do Eliseu).
+
+- 23/12/2026, ferias-30-ou-15-15 (comentário do Eliseu): R$ 3.000: 30 dias = 4.000 na saída e zero em fevereiro; 15+15 = 2.000 + 1.500, duas vezes; soma de 7.000 nos dois. Regras do fracionamento (14/5/5, 2 dias antes de feriado ou folga). 71,2 s.
+- 23/12/2026, prazo-vender-ferias (resposta em vídeo ao Tiago): pedir até 15 dias antes de fechar o período aquisitivo (entrou em 10/03 -> 22/02); fora do prazo a empresa pode recusar; coletivas dependem de acordo. CTA: dia e mês de admissão. 66,3 s.
