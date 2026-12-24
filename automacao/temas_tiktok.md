@@ -216,3 +216,6 @@ Fechamento padrão: "Olha por quê" logo depois do gancho.
 
 - 23/12/2026, ferias-30-ou-15-15 (comentário do Eliseu): R$ 3.000: 30 dias = 4.000 na saída e zero em fevereiro; 15+15 = 2.000 + 1.500, duas vezes; soma de 7.000 nos dois. Regras do fracionamento (14/5/5, 2 dias antes de feriado ou folga). 71,2 s.
 - 23/12/2026, prazo-vender-ferias (resposta em vídeo ao Tiago): pedir até 15 dias antes de fechar o período aquisitivo (entrou em 10/03 -> 22/02); fora do prazo a empresa pode recusar; coletivas dependem de acordo. CTA: dia e mês de admissão. 66,3 s.
+- 24/12/2026, ceia-quem-paga (véspera de Natal): ceia pra 8 = R$ 664 (InfoPrice, nov/2026); um paga tudo x R$ 83 cada; diferença de R$ 581 = mais de 1/3 do mínimo. 65 s.
+- Leitura do Studio 24/12 (0h): vender-10-dias 58 mil (26 s, 7% até o fim, +43 seguidores, US$ 2,20). Os 3 de 23/12 fracos: demissao-volta-ferias 490 em 5 h (17 s, 5,7%), ferias-30-ou-15-15 602 (21 s, 8,4%), prazo-vender-ferias 136 (15 s, 5,1%). Evitar 3 vídeos do mesmo assunto no mesmo dia; dúvida de regra rende mais como resposta escrita.
+- Fila: "Férias é ilusão?" (sábado 26/12, aprovado); vender os 30 dias de férias. IPVA e IPTU à vista ou parcelado JÁ FEITOS.
