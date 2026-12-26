@@ -1,0 +1,18 @@
+{
+ "audio_blocos": [
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/narracao-vsl/bloco1.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/narracao-vsl/bloco2.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/narracao-vsl/bloco3.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/narracao-vsl/bloco4.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/narracao-vsl/bloco5.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/narracao-vsl/bloco6.mp3"
+ ],
+ "duracoes": [
+  35.783,
+  27.226,
+  31.837,
+  29.74,
+  61.828,
+  49.713
+ ]
+}
