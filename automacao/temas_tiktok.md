@@ -221,3 +221,4 @@ Fechamento padrão: "Olha por quê" logo depois do gancho.
 - Fila: "Férias é ilusão?" (sábado 26/12, aprovado); vender os 30 dias de férias. IPVA e IPTU à vista ou parcelado JÁ FEITOS.
 - 26/12/2026, ferias-e-ilusao (comentário mais curtido do vender-10-dias): R$ 3.000: caem 4.000, 3.000 adiantados, 1.000 a mais; ano 37.000 em 11 meses x 36.000 em 12 (sem 13º). 69,1 s.
 - ceia-quem-paga (24/12): não rendeu, segundo o Matheus (números não conferidos).
+- 26/12/2026, vender-30-dias-ferias (comentários do vender-10-dias): só 10 dias viram abono; R$ 3.000: vende 10 = 5.000; trabalha os 30 = 7.000; com férias em dobro na Justiça = 11.000. Grade de 30 dias no gancho. 70,5 s.
