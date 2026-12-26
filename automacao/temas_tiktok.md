@@ -219,3 +219,5 @@ Fechamento padrão: "Olha por quê" logo depois do gancho.
 - 24/12/2026, ceia-quem-paga (véspera de Natal): ceia pra 8 = R$ 664 (InfoPrice, nov/2026); um paga tudo x R$ 83 cada; diferença de R$ 581 = mais de 1/3 do mínimo. 65 s.
 - Leitura do Studio 24/12 (0h): vender-10-dias 58 mil (26 s, 7% até o fim, +43 seguidores, US$ 2,20). Os 3 de 23/12 fracos: demissao-volta-ferias 490 em 5 h (17 s, 5,7%), ferias-30-ou-15-15 602 (21 s, 8,4%), prazo-vender-ferias 136 (15 s, 5,1%). Evitar 3 vídeos do mesmo assunto no mesmo dia; dúvida de regra rende mais como resposta escrita.
 - Fila: "Férias é ilusão?" (sábado 26/12, aprovado); vender os 30 dias de férias. IPVA e IPTU à vista ou parcelado JÁ FEITOS.
+- 26/12/2026, ferias-e-ilusao (comentário mais curtido do vender-10-dias): R$ 3.000: caem 4.000, 3.000 adiantados, 1.000 a mais; ano 37.000 em 11 meses x 36.000 em 12 (sem 13º). 69,1 s.
+- ceia-quem-paga (24/12): não rendeu, segundo o Matheus (números não conferidos).
