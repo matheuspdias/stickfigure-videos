@@ -222,3 +222,5 @@ Fechamento padrão: "Olha por quê" logo depois do gancho.
 - 26/12/2026, ferias-e-ilusao (comentário mais curtido do vender-10-dias): R$ 3.000: caem 4.000, 3.000 adiantados, 1.000 a mais; ano 37.000 em 11 meses x 36.000 em 12 (sem 13º). 69,1 s.
 - ceia-quem-paga (24/12): não rendeu, segundo o Matheus (números não conferidos).
 - 26/12/2026, vender-30-dias-ferias (comentários do vender-10-dias): só 10 dias viram abono; R$ 3.000: vende 10 = 5.000; trabalha os 30 = 7.000; com férias em dobro na Justiça = 11.000. Grade de 30 dias no gancho. 70,5 s.
+- 27/12/2026 (manhã), demitido-5-valores: R$ 3.000, 2 anos, demitido em 15/01/2027: saldo 1.500 + aviso de 36 dias 3.600 + 13º 2/12 500 + férias 4.333 + multa 2.400 = 12.333. Lista fixa com barras; CTA: comenta o número. 73,9 s.
+- Leitura do Studio 26/12 (18h50): vender-10-dias 88 mil; ferias-e-ilusao 4.540 em 9 h (14,8 s, 5,8%, +16 seguidores); demissao-volta-ferias 1.500; ceia-quem-paga 188. vender-30-dias-ferias fica pra 27/12 às 18h.
