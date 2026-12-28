@@ -22,7 +22,7 @@ def capa(c, t):
         if h2 > 3:
             rrect(c, x - 35, 1080 - h1 - h2, 70, h2, 6); fs(c, GREEN, 4)
     text(c, "ano 1", 155, 1125, 46, MARKER, NAVY); text(c, "ano 10", 915, 1125, 46, MARKER, GREEN)
-    text(c, "de + R$ 200 de juros", 330, 640, 54, MARKER, NAVY); text(c, "a + R$ 5.300 por ano", 340, 715, 54, MARKER, GREEN)
+    text(c, "de + R$ 200 de juros", 350, 640, 46, MARKER, NAVY); text(c, "a + R$ 5.300 por ano", 350, 708, 46, MARKER, GREEN)
     c.save(); c.translate(540, 1262); hl(c, "NÃO DESISTE NO 1º ANO", 0, 0, 68, LGREEN, GREEN); c.restore()
     other(c, 10, 540, 1482, 0.34, [(0, "think")], [(0, "happy")], shirt=ORANGE, fid=2)
     c.save(); c.translate(540, 1572); hl(c, "FAZ A CONTA", 0, 0, 70, LYELLOW); c.restore()
