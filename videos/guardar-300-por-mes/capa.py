@@ -14,7 +14,7 @@ def capa(c, t):
     rgb(c, NAVY); c.paint()
     rrect(c, 40, 230, 1000, 1460, 40); fs(c, PAPER, 0)
     text(c, "R$ 300 POR MÊS", 540, 355, 108, MARKER, GREEN)
-    text(c, "EM 2027 VALE A PENA?", 540, 475, 78, MARKER, NAVY)
+    text(c, "EM 2027 VALE A PENA?", 540, 475, 74, MARKER, NAVY)
     line(c, 110, 1080, 970, 1080, 7, INK)
     for i, s in enumerate((3792, 7964, 12552, 17599, 23152, 29259, 35977, 43367, 51496, 60437)):
         x = 155 + i * 86; h1 = 3600 * (i + 1) * 0.0072; h2 = s * 0.0072 - h1
@@ -22,7 +22,7 @@ def capa(c, t):
         if h2 > 3:
             rrect(c, x - 35, 1080 - h1 - h2, 70, h2, 6); fs(c, GREEN, 4)
     text(c, "ano 1", 155, 1125, 46, MARKER, NAVY); text(c, "ano 10", 915, 1125, 46, MARKER, GREEN)
-    text(c, "+ R$ 200", 260, 960, 60, MARKER, RED)
+    text(c, "de + R$ 200 de juros", 330, 640, 54, MARKER, NAVY); text(c, "a + R$ 5.300 por ano", 340, 715, 54, MARKER, GREEN)
     c.save(); c.translate(540, 1262); hl(c, "NÃO DESISTE NO 1º ANO", 0, 0, 68, LGREEN, GREEN); c.restore()
     other(c, 10, 540, 1482, 0.34, [(0, "think")], [(0, "happy")], shirt=ORANGE, fid=2)
     c.save(); c.translate(540, 1572); hl(c, "FAZ A CONTA", 0, 0, 70, LYELLOW); c.restore()
