@@ -228,3 +228,6 @@ Fechamento padrão: "Olha por quê" logo depois do gancho.
 - 28/12/2026 manhã, trocar-de-emprego-500: 3.000 + vale 700 = 3.451 x 3.500 sem vale = 3.191 (-260/mês); empate em 3.800. 63,7 s.
 - 28/12/2026 12h, ganho-3-mil-carro-40: parcela 1.035 (48x, 1,96% a.m.) + custos = 2.018 de 2.751; sobra 733; usado de 15 mil à vista = 870/mês. 66,8 s.
 - 28/12/2026 18h, guardar-300-por-mes: ano 1 = 3.809 (+200); 5 anos 23 mil; ano 8 os juros passam o depósito; 10 anos 60 mil (10% a.a. líquido). 70,9 s.
+- Leitura do Studio 29/12 (16h45): trocar-de-emprego-500 12 mil em 32 h (18 s, 6%, US$ 3,70); guardar-300-por-mes 6.730 em 8 h (17 s, 5,9%, 33 compart., 57 salvos, +19 seguidores), postado 29/12 8h43; ganho-3-mil-carro-40 3.399 em 23 h (15 s, 5,4%), postado 28/12 18h. Postar às 18h não derrubou o da manhã.
+- 29/12/2026 18h, mudar-de-cidade-1500 (comentário no de emprego): +1.500 = 1.317 líquido - 1.150 de custo = 167/mês; mudança de 4.000 = 24 meses. 65,3 s.
+- Fila: "Guardar por 10 anos? Melhor gastar logo!" (comentário no guardar-300; sugerido, ainda não aprovado): gastar 150 + guardar 150 = ~30 mil em 10 anos a 10% a.a.
