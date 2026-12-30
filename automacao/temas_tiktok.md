@@ -232,3 +232,4 @@ Fechamento padrão: "Olha por quê" logo depois do gancho.
 - 29/12/2026 18h, mudar-de-cidade-1500 (comentário no de emprego): +1.500 = 1.317 líquido - 1.150 de custo = 167/mês; mudança de 4.000 = 24 meses. 65,3 s.
 - Fila: "Guardar por 10 anos? Melhor gastar logo!" (comentário no guardar-300; sugerido, ainda não aprovado): gastar 150 + guardar 150 = ~30 mil em 10 anos a 10% a.a.
 - 29/12/2026 (noite), carro-60x-ou-vista: carro de 60 mil em 60x (2,03% a.m.) = 104 mil, contra guardar os mesmos 1.740/mês no CDI: à vista no mês 31 e 59 mil no mês 60. Duas barras lado a lado + calendário. 70,4 s. Postar com alguns dias de distância do ganho-3-mil-carro-40.
+- 30/12/2026 (manhã), gastar-ou-guardar-10-anos (comentário no guardar-300): R$ 300/mês por 10 anos: gasta tudo 36 mil; guarda tudo 60 mil; metade = 18 mil curtidos + 30 mil na conta. IBGE: aos 40, mais 40 anos em média. CTA: comenta 1, 2 ou 3. 65,7 s.
