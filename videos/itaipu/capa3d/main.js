@@ -148,7 +148,7 @@ const tx_=(id,h,x,y,fs,c,rot=0,al='center')=>{const e=el(id,'big',h);e.style.css
 const seta=(id,d,p)=>{const e=el(id,'seta',`<svg width=1920 height=1080 style="display:block"><path d="${d}" fill=none stroke=#0b1016 stroke-width=62 stroke-linecap=round /><path d="${p}" fill=#0b1016 stroke=#0b1016 stroke-width=30 stroke-linejoin=round /><path d="${d}" fill=none stroke=#ff2f2f stroke-width=34 stroke-linecap=round /><path d="${p}" fill=#ff2f2f /></svg>`);e.style.left=e.style.top='0px';e.style.opacity=1};
 const SC=()=>G('sc',seco);
 const cena=(p,q,f)=>{S=SC().S;bs=.06;ex=1.06;look(V(...p),V(...q),f)};
-shot(0,t=>{cena([-12,15,51],[-17.5,15.8,-6],50);tx_('a1','CADÊ<br>O RIO?',1395,235,225,'#ffd21f',0)});
+shot(0,t=>{cena([-12,15,51],[-17.5,15.8,-6],50);tx_('a1','CADÊ<br>O RIO?',1395,268,215,'#ffd21f',0)});
 shot(5,t=>{cena([-12,15,51],[-17.5,15.8,-6],50);tx_('b1','SECARAM?!',1330,165,178,'#ffffff',0)});
 T.sort((a,b)=>a[0]-b[0]);window.CORTES=T.map(x=>x[0]);
 window.renderFrame=t=>{reset();C.ghost.scale.set(1,1,1);C.ghost.position.x=0;if(X.duto)X.duto.visible=false;if(X.risco)X.risco.visible=false;if(X.s11)X.s11.forEach(q=>q.visible=false);if(lz.mp){if(lz.mp.full)lz.mp.full.visible=false;lz.mp.ext.visible=lz.mp.exS.visible=false}let i=T.length-1;while(i>0&&T[i][0]>t)i--;T[i][1](t);if(S===C.S){C.ripple(t);C.cars(t)}if(sh){cam.position.x+=Math.sin(t*91)*sh;cam.position.y+=Math.cos(t*77)*sh;cam.updateMatrixWorld()}bl.strength=bs;rd.toneMappingExposure=ex;rp.scene=S;comp.render()};
