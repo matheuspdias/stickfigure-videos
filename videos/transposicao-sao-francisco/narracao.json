@@ -1,0 +1,24 @@
+{
+ "audio_blocos": [
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/transposicao-sao-francisco/bloco1.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/transposicao-sao-francisco/bloco2.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/transposicao-sao-francisco/bloco3.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/transposicao-sao-francisco/bloco4.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/transposicao-sao-francisco/bloco5.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/transposicao-sao-francisco/bloco6.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/transposicao-sao-francisco/bloco7.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/transposicao-sao-francisco/bloco8.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/transposicao-sao-francisco/bloco9.mp3"
+ ],
+ "duracoes": [
+  25.085,
+  31.819,
+  75.992,
+  61.927,
+  27.825,
+  57.329,
+  69.513,
+  62.949,
+  30.716
+ ]
+}
