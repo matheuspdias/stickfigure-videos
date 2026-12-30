@@ -1,0 +1,16 @@
+import * as THREE from 'three';
+export const c01=x=>Math.max(0,Math.min(1,x)), ez=x=>{x=c01(x);return x*x*(3-2*x)}, mix=(a,b,k)=>a+(b-a)*k, seg=(t,a,b)=>c01((t-a)/(b-a));
+export const rng=s=>()=>((s=(s*16807)%2147483647)/2147483647);
+export const canvas=(w,h,f,rep)=>{const c=document.createElement('canvas');c.width=w;c.height=h;f(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;if(rep)t.wrapS=t.wrapT=THREE.RepeatWrapping;return t};
+const wrapDot=(x,W,H,px,py,r)=>{for(const dx of[-W,0,W])for(const dy of[-H,0,H]){if(px+dx<-r||px+dx>W+r||py+dy<-r||py+dy>H+r)continue;x.beginPath();x.arc(px+dx,py+dy,r,0,7);x.fill()}};
+export const rockTex=(seed,base=[104,108,118])=>canvas(1024,1024,(x,W,H)=>{const r=rng(seed);x.fillStyle=`rgb(${base})`;x.fillRect(0,0,W,H);for(let i=0;i<900;i++){const d=(r()-.5)*46;x.fillStyle=`rgba(${base.map(b=>b+d|0)},.35)`;wrapDot(x,W,H,r()*W,r()*H,8+r()*60)}for(let i=0;i<2600;i++){const d=(r()-.5)*90;x.fillStyle=`rgba(${base.map(b=>b+d|0)},.5)`;wrapDot(x,W,H,r()*W,r()*H,1+r()*3)}for(let i=0;i<42;i++){let a=r()*W,b=r()*H,an=.5+r()*.6;x.strokeStyle=`rgba(30,33,42,${.25+r()*.4})`;x.lineWidth=1+r()*2.5;x.beginPath();x.moveTo(a,b);for(let k=0;k<8;k++){a+=Math.cos(an)*(20+r()*30);b+=Math.sin(an)*(20+r()*30);an+=(r()-.5)*.9;x.lineTo(a,b)}x.stroke()}},true);
+export const soilTex=(seed,base)=>canvas(1024,1024,(x,W,H)=>{const r=rng(seed);x.fillStyle=`rgb(${base})`;x.fillRect(0,0,W,H);for(let i=0;i<700;i++){const d=(r()-.5)*34;x.fillStyle=`rgba(${base.map(b=>b+d|0)},.4)`;wrapDot(x,W,H,r()*W,r()*H,10+r()*50)}for(let i=0;i<5000;i++){const d=(r()-.4)*80;x.fillStyle=`rgba(${base.map(b=>b+d|0)},.6)`;wrapDot(x,W,H,r()*W,r()*H,1+r()*3.4)}},true);
+export const std=(o)=>new THREE.MeshStandardMaterial({roughness:.8,...o});
+export const box=(w,h,d,m,x=0,y=0,z=0)=>{const b=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);b.position.set(x,y,z);b.castShadow=b.receiveShadow=true;return b};
+export const cyl=(r,h,m,x=0,y=0,z=0,ax='y',r2=r,s=32)=>{const b=new THREE.Mesh(new THREE.CylinderGeometry(r2,r,h,s),m);if(ax=='x')b.rotation.z=Math.PI/2;if(ax=='z')b.rotation.x=Math.PI/2;b.position.set(x,y,z);b.castShadow=b.receiveShadow=true;return b};
+export const puffTex=()=>canvas(128,128,x=>{const g=x.createRadialGradient(64,64,0,64,64,64);for(let i=0;i<=8;i++)g.addColorStop(i/8,`rgba(255,255,255,${Math.pow(1-i/8,1.6)})`);x.fillStyle=g;x.fillRect(0,0,128,128)});
+const root=document.getElementById('ui');
+export const ui=(cls,html)=>{const d=document.createElement('div');d.className=cls;d.innerHTML=html;d.style.opacity=0;root.appendChild(d);return d};
+const v=new THREE.Vector3();
+export const pin=(el,cam,x,y,z,op,dx=0,dy=0)=>{v.set(x,y,z).project(cam);el.style.left=(v.x*.5+.5)*1920+dx+'px';el.style.top=(-v.y*.5+.5)*1080+dy+'px';el.style.opacity=op};
+export const sun=(scene,o={})=>{const h=new THREE.HemisphereLight(o.sky??0xcfe4ff,o.gr??0x6b5a48,o.hi??1.1);scene.add(h);const s=new THREE.DirectionalLight(o.col??0xfff0d8,o.si??3.2);s.position.set(...(o.pos??[70,120,90]));s.castShadow=true;s.shadow.mapSize.set(2048,2048);const q=o.q??130;Object.assign(s.shadow.camera,{left:-q,right:q,top:q,bottom:-q,near:1,far:420});s.shadow.bias=-.0006;s.shadow.normalBias=.25;scene.add(s,s.target);return{h,s}};
