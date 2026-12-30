@@ -1,0 +1,2 @@
+cd /home/claude/rev/test/reverse-engineer-video/work/metro8; mkdir -p partes; F=$1
+for i in 0 1 2 3 4 5 6 7; do a=$((i*62)); b=$((a+62)); [ $i = 7 ] && b=$F; [ -f partes/p$i.ok ] && continue; for k in 1 2 3; do node ../../scripts/render.cjs src partes/p$i.mp4 --start $a --end $b --fps 24 --workers 2 --size 1920x1080 > partes/p$i.log 2>&1 && grep -q "done:" partes/p$i.log && touch partes/p$i.ok && break; done; done; echo fim > partes/fim
