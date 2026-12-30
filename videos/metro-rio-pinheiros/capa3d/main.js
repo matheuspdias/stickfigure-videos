@@ -147,7 +147,7 @@ const H1=()=>G('h1',()=>heroi({tx:15.2})),H2=()=>G('h2',()=>heroi({train:false,b
 const tx_=(id,h,x,y,fs,c,rot=0,al='center')=>{const e=el(id,'big',h);e.style.cssText+=`;font-size:${fs}px;line-height:.93;letter-spacing:-6px;color:${c};-webkit-text-stroke:${Math.round(fs*.13)}px #0b1016;paint-order:stroke fill;text-shadow:0 14px 0 rgba(0,0,0,.35);text-align:${al};transform:translate(-50%,-50%) rotate(${rot}deg)`;put(e,x,y,1)};
 const seta=(id,d,p)=>{const e=el(id,'seta',`<svg width=1920 height=1080 style="display:block"><path d="${d}" fill=none stroke=#0b1016 stroke-width=62 stroke-linecap=round /><path d="${p}" fill=#0b1016 stroke=#0b1016 stroke-width=30 stroke-linejoin=round /><path d="${d}" fill=none stroke=#ff2f2f stroke-width=34 stroke-linecap=round /><path d="${p}" fill=#ff2f2f /></svg>`);e.style.left=e.style.top='0px';e.style.opacity=1};
 shot(0,t=>{S=H1().S;bs=.07;ex=1.06;look(V(-1,3,57),V(1.8,-6.6,0),36.5);tx_('a1','COM<br>EXPLOSIVO!',500,800,143,'#ffd21f')});
-shot(5,t=>{S=H1().S;bs=.07;ex=1.06;look(V(-1,3,57),V(1.8,-6.6,0),36.5);tx_('b1','COMO?',495,785,262,'#ffd21f',-4)});
+shot(5,t=>{S=H1().S;bs=.07;ex=1.06;look(V(-1,3,57),V(1.8,-6.6,0),36.5);tx_('b1','COMO?',512,785,240,'#ffd21f',-4)});
 shot(10,t=>{S=H2().S;bs=.12;ex=.95;look(V(-1,3,57),V(1.8,-6.6,0),36.5);tx_('c1','EXPLODIRAM<br>AQUI!',505,800,143,'#ffd21f')});
 shot(15,t=>{S=H1().S;bs=.07;ex=1.06;look(V(-1,3,57),V(1.8,-6.6,0),36.5);tx_('d1','NÃO FOI O<br>TATUZÃO',500,800,150,'#ffffff')});
 T.sort((a,b)=>a[0]-b[0]);window.CORTES=T.map(x=>x[0]);
