@@ -1,0 +1,24 @@
+{
+ "audio_blocos": [
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/metro-rio-pinheiros/bloco1.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/metro-rio-pinheiros/bloco2.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/metro-rio-pinheiros/bloco3.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/metro-rio-pinheiros/bloco4.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/metro-rio-pinheiros/bloco5.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/metro-rio-pinheiros/bloco6.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/metro-rio-pinheiros/bloco7.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/metro-rio-pinheiros/bloco8.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/metro-rio-pinheiros/bloco9.mp3"
+ ],
+ "duracoes": [
+  25.642,
+  63.476,
+  40.253,
+  40.594,
+  89.889,
+  58.27,
+  61.247,
+  70.192,
+  33.821
+ ]
+}
