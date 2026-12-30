@@ -1,0 +1,28 @@
+{
+ "audio_blocos": [
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/itaipu/bloco1.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/itaipu/bloco2.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/itaipu/bloco3.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/itaipu/bloco4.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/itaipu/bloco5.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/itaipu/bloco6.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/itaipu/bloco7.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/itaipu/bloco8.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/itaipu/bloco9.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/itaipu/bloco10.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/itaipu/bloco11.mp3"
+ ],
+ "duracoes": [
+  21.933,
+  30.925,
+  50.683,
+  34.587,
+  53.51,
+  52.262,
+  42.122,
+  26.49,
+  38.163,
+  22.711,
+  27.43
+ ]
+}
