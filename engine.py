@@ -431,8 +431,8 @@ def card(c, col=PURPLE):
     rgb(c, INK); c.fill()
     rrect(c, -70, 0, 38, 28, 5)
     fs(c, YELLOW, 4)
-    circle(c, 46, 30, 17, RED, 0)
-    circle(c, 66, 30, 17, ORANGE, 0)
+    line(c, -10, 8, 74, 8, 6, (1, 1, 1))
+    line(c, 24, 32, 74, 32, 6, (1, 1, 1))
 
 
 def bank(c):
