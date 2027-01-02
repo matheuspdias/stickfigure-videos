@@ -1,0 +1,26 @@
+{
+ "audio_blocos": [
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/tunel-santos/bloco1.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/tunel-santos/bloco2.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/tunel-santos/bloco3.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/tunel-santos/bloco4.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/tunel-santos/bloco5.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/tunel-santos/bloco6.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/tunel-santos/bloco7.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/tunel-santos/bloco8.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/tunel-santos/bloco9.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/tunel-santos/bloco10.mp3"
+ ],
+ "duracoes": [
+  27.685,
+  39.584,
+  40.803,
+  46.243,
+  50.05,
+  46.121,
+  47.444,
+  47.967,
+  47.618,
+  54.949
+ ]
+}
