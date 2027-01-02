@@ -1,0 +1,26 @@
+{
+ "audio_blocos": [
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/santos/bloco1.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/santos/bloco2.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/santos/bloco3.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/santos/bloco4.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/santos/bloco5.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/santos/bloco6.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/santos/bloco7.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/santos/bloco8.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/santos/bloco9.mp3",
+  "https://raw.githubusercontent.com/matheuspdias/stickfigure-videos/main/audio_narracao/santos/bloco10.mp3"
+ ],
+ "duracoes": [
+  34.506,
+  44.809,
+  46.794,
+  36.763,
+  41.247,
+  46.481,
+  40.037,
+  46.597,
+  76.41,
+  69.165
+ ]
+}
